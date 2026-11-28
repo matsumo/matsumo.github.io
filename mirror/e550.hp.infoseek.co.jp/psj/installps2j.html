@@ -1,0 +1,133 @@
+<html>
+<head>
+<title>PogoShell2.0勝手に日本語化　インストール方法</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="psj.css" rel="stylesheet" type="text/css"/>
+</head>
+<body><hr/>
+<h1>用意するもの</h1>
+<ul>
+<li>PogoShell 2.0 Beta3(PogoShell2.0Beta3.zip) <a href="http://www.vorc.org/document/pogoshell/shell_jp.html">ここからダウンロード</a>
+<li>恵梨沙フォント バージョン 1.00(elisa100.lzh) <a href="http://hp.vector.co.jp/authors/VA002310/">ここからダウンロード</a>
+<li>PogoShell 2.0 Beta3勝手に日本語化(ps20b3j0.lzh) <a href="download2.html">ここからダウンロード</a>
+</li></li></li></ul>
+<img alt="用意したファイル" height="209" src="img/ps2j0.png" width="288"/><br/>
+<h1>インストール</h1>
+<div>
+PogoShell2.0Beta3.zipを解凍します。<br/>
+ps20b3j0.lzhをPogoShell2.0Beta3.zipを解凍したフォルダに上書きで解凍します。<br/>
+(メッセージを日本語化したくない場合はpogo.cfgは上書きしないでください)<br/>
+</div>
+<img alt="アーカイブを解凍" height="209" src="img/ps2j1.png" width="288"/><br/>
+<div>
+elisa100.lzh内のELISA100.FNTをPogoShell2.0Beta3\に解凍します<br/>
+</div>
+<img alt="恵梨沙フォントを解凍" height="209" src="img/ps2j2.png" width="288"/><br/>
+<div>
+恵梨沙フォント(Original版)をFONTX2形式に変換します。<br/>
+PogoShell2.0Beta3\にある_ExecuteMe.batを実行します。
+</div>
+<img alt="FONTX2形式に変換" height="209" src="img/ps2j3.png" width="288"/><br/>
+<img alt="変換中の様子" height="356" src="img/ps2j4.png" width="508"/><br/>
+<div>
+変換が成功すると、PogoShell2.0Beta3\にあったELISA100.FNTが無くなり、代わりにPogoShell2.0Beta3\root\.shell\fonts\ELISA100X2.FNTが出来ています。<br/>
+</div>
+<img alt="FONTX2形式に変換された恵梨沙フォント" height="209" src="img/ps2j5.png" width="288"/><br/>
+<div>
+PogoShell2.0Beta3\にある_ExecuteMe.bat、_ELISA100_FONTX2_patch.EXEの2つのファイルはもう不要なので削除します。
+</div>
+<img alt="不要なファイルを削除" height="209" src="img/ps2j6.png" width="288"/><br/>
+<h1>イメージの作成</h1>
+<div>
+ここから先の作業は、日本語化する前のPogoShellと同じです。<br/>
+PogoShell2.0Beta3\にあるbuild.batを起動すると、flashme.gbaが作成されます。<br/>
+</div>
+<img alt="ROMイメージの作成" height="209" src="img/ps2j7.png" width="288"/><br/>
+<img alt="作成したROMイメージ" height="209" src="img/ps2j8.png" width="288"/><br/>
+<div>
+あとはフラッシュカートリッジにflashme.gbaを転送してGBAで実行！<br/>
+</div>
+<img alt="起動直後" border="1" height="160" src="img/ps2j9.png" width="240"/><br/>
+<h1>現時点でわかっている問題点・制限事項</h1>
+<ul>
+<li>TextViewerで全角文字を表示すると、一部はみ出したり表示されない文字があります<br/>
+テキストの閲覧には日本語もばっちりの<a href="http://donki.adam.ne.jp/">SEMI-POGO</a>を使わせていただきましょう!!</li>
+<li>変な日本語訳があるかも(私が適当に訳したので(^^;)</li>
+<li>16dot以上のフォントは右側が欠けます(描画速度向上のためです)</li>
+<li>themeファイルで日本語フォントの選択が出来ません<br/>
+(日本語フォントファイル名はELISA100X2.fnt固定です。パスはpogo.cfgの設定に依存)</li>
+</ul>
+<ul>
+以下は問題点ではないですが…
+<li>半角カナが表示されないのは、半角フォントを入れ替えれば表示されます<br/>
+→<a href="http://www.angelfire.com/ga3/satou/">佐藤進</a>様が半角カタカナ対応フォントを公開してくださいました。ありがたく使わせていただきましょう。</li>
+<li>romfilesysのファイル名エントリーのサイズは32byte(ファイル名27byte+'.'+拡張子3byte+'\0')なので<br/>
+32byte以上のファイル名はmakefs.exeがROMイメージを作成する際に32byteに縮められます。<br/>
+もし、27文字目が全角の1byte目だった場合は文字化けします</li>
+</ul>
+<h1>メモ</h1>
+<div>
+●readmeには書いていないみたいだけど、覚えていると便利そうなキーアサイン
+<table>
+<tr><th>L+↑</th><td>ListView先頭に移動</td></tr>
+<tr><th>R+↑</th><td>ListView前ページに移動</td></tr>
+<tr><th>L+↓</th><td>ListView最後に移動</td></tr>
+<tr><th>R+↑</th><td>ListView次ページに移動</td></tr>
+<tr><th>L+B</th><td>SRAMに移動</td></tr>
+<tr><th>R+B</th><td>/に移動</td></tr>
+<tr><th>L+START</th><td>setting表示</td></tr>
+<tr><th>L+R+SELECT</th><td>about表示</td></tr>
+<tr><th>L+↑押しながら電源ON、<br/>BIOS画面が消えたら離す</th><td>SRAM初期化(1.2→2.0コンバートが失敗して起動しない時に使うと便利かも?)</td></tr>
+</table>
+</div>
+<br/>
+<div>
+●起動時にスプラッシュを表示(1.3みたいに)<br/>
+.shell/splash.bmp<br/>
+を置いておく(Windows BITMAP形式でOK。bmp2bmで変換する必要なし)<br/>
+<br/>
+※2004/9/7追記 ソースを見るとそれらしい記述があったのですが、バグがあって動かないみたいです<br/>
+PogoShell2.0beta3j0のソースを修正してコンパイルしたpogo.gbaを置いておきます<br/>
+スプラッシュを表示したい方はダウンロードしてpogo.gba入れ替えてください<br/>
+<a href="archive/pogo20b3j0p0.lzh">ダウンロード</a><br/><br/>
+修正箇所、pogodist\shell2\main.c
+<pre>
+601:	if(find_section(config_fp, "settings"))
+602:	{
+603:		char *name, *val;
+<font style="background-color=#ffc0c0">604:		int c;		//追加</font>
+605:		while((c = read_line(tmp, sizeof(tmp), config_fp)) &gt;= 0)
+606:		{
+</pre>
+</div>
+<br/>
+<div>
+●MOD player, BMP viewer, text reader, SRAM converter無しのpogo_small.gbaを作成<br/>
+(pogo.gba 47,456byte → pogo_small.gba 36,232byte)<br/>
+<br/>
+shell2/Makefileの最後の2行に $(LIBFCLASHCART)追加<br/>
+<pre>
+$(TARGET)_small.elf : $(SMALL_OBJFILES) $(POGO)\lib\$(LIBFILE)
+	$(LD) -mthumb-interwork -nostdlib -Wl,$(LDFLAGS) -o $(TARGET)_small.elf $(SMALL_OBJFILES) $(LIBS)
+</pre>
+<center>↓</center>
+<pre>
+$(TARGET)_small.elf : $(SMALL_OBJFILES) $(POGO)\lib\$(LIBFILE) <font style="background-color=#ffc0c0">$(LIBFCLASHCART)</font>
+	$(LD) -mthumb-interwork -nostdlib -Wl,$(LDFLAGS) -o $(TARGET)_small.elf $(SMALL_OBJFILES) $(LIBS) <font style="background-color=#ffc0c0">$(LIBFCLASHCART)</font>
+</pre>
+<br/>
+59行目に-p追加<br/>
+<pre>
+	gbafix -t"POGOSHELL" $(TARGET)_small.gba
+</pre>
+<center>↓</center>
+<pre>
+	gbafix <font style="background-color=#ffc0c0">-p</font> -t"POGOSHELL" $(TARGET)_small.gba
+</pre>
+<br/>
+shell2に移動してmake pogo_small.gba (libpogoは既に作成済みとする)<br/>
+gbafixで64KBに切り上げられてしまうので余り意味無いかも…
+</div>
+<div class="back"><a href="index.html">戻る</a></div>
+</body>
+</html>

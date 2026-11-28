@@ -1,0 +1,17 @@
+<html>
+<head>
+<meta content="text/html; CHARSET=utf-8" http-equiv="Content-Type"/>
+<link href="omura.css" rel="stylesheet" type="text/css"/>
+<title>OMuRA (Old-sc Multi Running Architecture)</title>
+</head>
+<body>
+<h1>OMuRA(Old-sc Multi Running Architecture)</h1>
+<div class="picture">
+<img height="126" src="pic/1360k.jpg" width="317"/>
+</div>
+<div class="moji">
+OMuRAはCPUにSC61860(Old-SC)を搭載したポケコン(PC-12xx,13xx,14xxシリーズ)のマルチエミュレーターです(Windows用)。
+</div>
+<br/><br/><br/>
+</body>
+</html>

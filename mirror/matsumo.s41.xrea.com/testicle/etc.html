@@ -1,0 +1,89 @@
+<html>
+<head>
+<title>
+その他のツール配布
+</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="be500.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<h1>その他のツール配布</h1>
+<div class="header">
+まつもが作成したCEマシンをサーバとして使用する際に便利かもしれないツールです<br/>
+全てフリーソフトです。気になったものがあったら使ってみてください<br/>
+<br/>
+バイナリはARM,MIPS,SH3,SH4を用意してありますが、動作確認しているのはMIPSのみです。<br/>
+上記以外のバイナリが必要な方はソースから自分でビルドしてください。<br/>
+<br/>
+<div class="warning">※けいこく※<br/>これらのツールを使用したことで生じるかもしれない、いかなる損害、不利益等に対しても作者はその責任を負いません。各使用者の責任でご使用ください。以上の点をご理解頂けない方は使用をご遠慮ください</div>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">だぶだぶ(dabDAV)</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<!-- <a href="archive/dipper100.lzh"> -->バイナリ<!-- </a> -->
+<!-- <a href="archive/xxx.lzh"> -->ソース<!-- </a> -->
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+WebDAV(HTTP 1.1を拡張したファイル転送プロトコル)を使用したWindows CE用のファイルサーバです。<br/>
+と、難しい能書きはどうでもよくて何ができるのかと言えば、母艦にActiveSyncやFTPクライアントを入れなくてもCEマシンと母艦がLANでつながっていれば、ファイルの一覧取得、コピー、移動、削除などの操作を行えるようになるソフトです。<br/>
+母艦側に特別なソフトは必要ありません。(Windows98, 2000, XPあたりのOSには標準で入っているWebフォルダの機能を使用します)<br/>
+CE側はdabDAVを起動するだけです。<br/>
+しかも、ファイルの操作には普段使い慣れた？エクスプローラをそのまま使用可能です。<br/>
+XPでは若干の制限があります。XP標準のWeb Client機能とは相性が悪いので、XPで使用したい場合はdabDAVをポート80以外で起動するか、XPのWeb Clientサービスを停止した状態で使用してください。<br/>
+<br/>
+とりあえず、ファイルの操作が一通りできることを主眼に作成しているのでRFC2518でMUSTととされていながら実装されていない機能もあります。<br/>
+<br/>
+Windows CE 2.11以降で動くと思います
+</td>
+</tr>
+</table>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">Dipper</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<a href="archive/dipper100.lzh">バイナリ</a>
+<!-- <a href="archive/xxx.lzh"> -->ソース<!-- </a> -->
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+DynamicDNSサーバの<a href="http://gnudip2.sourceforge.net/gnudip-www/">GnuDIP</a>向けクライアントソフトです。<br/>
+GnuDIPを使って運営されているDynamicDNSサーバのIPアドレス更新用クライアントとして使えると思います。<br/>
+作者は<a href="http://www.dyndns.it/">Impulso dynDNS</a>でのみ確認していますが、国内だと<a href="http://ddns.j-speed.net/">J-SPEED</a>、<a href="http://www.ieserver.net/">家サーバー・プロジェクト</a>などのクライアントとしても使用できるかもしれません(未確認)。<br/>
+<br/>
+Windows CE 2.11以降で動くと思います
+</td>
+</tr>
+</table>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">MiMS(Minimal Mail Server)</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<a href="archive/MiMS100.lzh">バイナリ</a>
+<!-- <a href="archive/xxx.lzh"> -->ソース<!-- </a> -->
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+受信専用の超低機能MTA(メールサーバ)です<br/>
+SMTP(他のMTAへのリレー機能は実装していません)とPOP3(APOP対応)の機能をそれなりに実装しています<br/>
+通信処理を複数スレッド化していないので、同時に1クライアントしか接続できません (^^;<br/>
+<br/>
+ネットワークにつながったCEマシンとMXレコードに対応したDDNSを使用すれば、とりあえず外からメールを受信できるようになります<br/>
+受信したメールは、POP3を使用して普通のMUA(Outlook Express, nPOPなどのメーラー)で読むことが出来ます<br/>
+<br/>
+Windows CE 2.11以降で動くと思います<br/>
+</td>
+</tr>
+</table>
+</div>
+<div class="footer">
+<a href="indexm.html">戻る</a>
+</div>
+</body>
+</html>

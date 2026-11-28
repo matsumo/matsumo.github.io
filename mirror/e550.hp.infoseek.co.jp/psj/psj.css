@@ -1,0 +1,83 @@
+
+/* Generator Lunar - Build 138 - on 2002/12/09 19:25:18 */
+
+A:active {
+color : #00c0c0 ;
+}
+
+A:link {
+color : #0000ff ;
+}
+
+A:visited {
+color : #007f00 ;
+}
+
+BODY {
+color : #000000 ;
+background-color : #f0f0f0 ;
+}
+
+H1 {
+font-size : medium ;
+background-color : silver ;
+width : 100% ;
+border-bottom-style : outset ;
+border-right-style : outset ;
+border-top-style : outset ;
+border-left-style : outset ;
+margin-top : 50px ;
+}
+
+IMG {
+margin-left : 50px ;
+margin-bottom : 50px ;
+}
+
+DIV {
+width : 100% ;
+padding-left : 10px ;
+}
+
+UL {
+width : 100% ;
+padding-left : 30px ;
+}
+
+IMG.counter {
+margin-left : 0px ;
+margin-bottom : 0px ;
+}
+
+DIV.back {
+margin-top : 150px ;
+text-align: center
+}
+
+DIV.img {
+margin-bottom : 8px ;
+text-align: center
+}
+
+DIV.desc {
+background-color : rgb(224,224,224) ;
+width : 90% ;
+margin-top : 4px ;
+margin-bottom : 20px ;
+}
+
+th {
+background-color : rgb(192,192,255) ;
+}
+
+td {
+background-color : rgb(224,224,255) ;
+}
+
+pre {
+background-color : white;
+border-color : #404040;
+border-style : solid;
+border-width : 1px;
+margin : 1px ;
+}

@@ -1,0 +1,284 @@
+<html>
+<head>
+<title>ポポペといっしょ(ポポペで動作確認をしたソフト(暫定版))</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/></head>
+<!--<body bgcolor="#ff4080" text="#ffffff" link="#ffff00" vlink="#00ff00" alink="#0000ff">-->
+--&gt;
+<body alink="#00c0c0" bgcolor="#ffffff" link="#0000ff" text="#000000" vlink="#007f00">
+<center>
+<h2>ポポペで動作確認をしたソフト(暫定版)</h2>
+</center>
+<p align="right"><font size="-1">
+最終更新日:2001年9月17日
+</font></p>
+<hr/><br/>
+ここでは、私が色々なソフトをポポペで動かしてみた結果を一覧にしてみました。<br/>
+まだまだ暫定版ということで、分類もされていないですし、見づらいと思いますがご容赦ください。<br/>
+また、皆様からの動作報告もお待ちしております。随時更新していこうと思っています<br/>
+<br/>
+<br/>
+<br/>
+-表の見方-<br/>
+○：動かしてみてとりあえず問題が無かったもの<br/>
+△：とりあえず動くが一部に問題があるもの<br/>
+×：動かなかったもの<br/>
+<br/>
+<br/>
+<br/>
+<pre><font size="+1">
+-動作確認結果(暫定版)-
+<!------------->
+×→○:Oyajin Apointment Ver.1.02 (0.99f)
+起動すると強制終了(Task Tray??)
+Task Trayを使わない&amp;tGetFile.dllに対応したらOK。
+
+×→○:Minute Mascot Ver.1.4, 1.3
+起動すると強制終了(Task Tray??)
+Task Trayを使わないようにしたらOK。→PostPet専用版も登場
+
+○:＠風手帳、＠風カード
+ばっちり動く!!
+PostPet専用版も登場!
+
+○:Map Fan CE 2000 (Build 29)
+ActiveSyncの入ったデスクトップマシンで一旦インストール。インストール先のcabファイルを手動でインストール。
+HPC,PsPCともOK(GPS連携はPsPCのみ。ツール登録はRegeditで)
+NMEAMonitorの登録
+HKEY_CURRENT_USER\Software\IPC\MapFanCE\Tool\
+に"NMEA Navi"という新規キーを作成して、その下に
+Exe="\Multimedia Card\TOOLS\nmeamon.exe"
+Name="NMEA Navigation"
+を作成する。
+
+△:GQ Ver.1.11, 1.10
+一覧表示ウインドウの下がはみ出す
+
+○:GS Bio Ver.1.04
+特に問題なし。
+
+△:Tascal Regedit Ver.0.62
+inport,exportができない。(FileDialog)
+Ps/PC,H/PC版ともに動きます。
+
+△:nfclock Ver.1.11
+背景選択、数字選択ができない。(FileDialog)
+HKEY_CURRENT_USER\Software\Local AppWizard-Generated Applications\nfclock\variable\
+background="\Multimedia Card\xxx.bmp"
+numberbmp="\Multimedia Card\yyy.bmp"
+
+△:Spread CE Ver.1.08(H/PC版)
+Open, Save Asができない(FileDialog)
+Ps/PC版は起動しない(aygshell.dll)
+
+○:Train Ver.0.43
+FileDiaogは独自なのでばっちり。
+Ver.0.45は画面がはみ出す????
+
+△:Next Train Ver.0.80
+右がはみ出します(下にスクロールバーが出る)
+Alarmが鳴らない。Alarmの通知方法の設定ができない。
+環境ファイル指定ができない(FileDialog)
+HKEY_CURRENT_USER\Software\TOYO-MASA\NextTrain\Configuration\
+CFG File="\Multimedia Card\DOCS\NextTrain\next.cfg"
+
+△:JDIC Ver.2.2
+Optionで辞書ファイルの指定ができない(FileDialog)
+HKEY_LOCAL_MACHINE\SOFTWARE\Jdic\
+DicPath="\Multimedia Card\EDICT"
+PDicPath="\Multimedia Card\xxxxxx"
+
+△:TascalWPC Ver.0.32(Ps/PC版)
+設定後すぐには反映されないので、一回電源をOFF/ONします。
+下がはみ出します。
+H/PC版も動きます。(右がはみ出します)
+
+△:MY Appearance Ver.1.0
+Schemeを手動で登録する必要あり→私のホームページのツールをご利用ください
+
+△:Tombo Ver.1.0beta4
+Propertyダイアログの右がはみだす。
+
+○:Quack Ver.1.24
+MIPSのH/PC (CE 2.0)用(mips/quack.dll)で動く(H/PC Pro(CE 2.11以降)用は動かないので注意!!)
+CAPSと左CTRL(もしくはTabと左CTRL)を入れ替えるとCTRLが使えるようになるので便利!!
+
+△:PQBox Ver.0.47
+右がはみ出します
+タスクトレーの機能が使用できない。
+ポポペ専用版が登場!
+
+△:robot
+右がはみ出す(ゲームにならない)
+
+△:Monster Tower Ver.0.10
+左右がはみ出す(ゲームにならない)
+
+○:CONSOLE Ver.0.28
+フォントによっては、BSキーを押したときに画面にごみが残る
+elisaフォントにすると半角で横80文字表示可能になります
+
+△:FALLING DICE Ver 1.0
+下がはみ出す(ゲームにならない)
+
+×:pStar Ver.1.60
+起動すると強制終了(Task Tray??)
+H/PC版、E55専用版ともにダメ。
+
+○:DiaTrain Ver.0.20
+ばっちり動く！
+ファイルダイアログも独自なのでばっちり。
+NextTrainと違ってアラームも設定可能。
+
+△:RegEdit Ver.0.11
+Import, Exportができない(FileDialog)
+ソースが公開されているので独自のFileDialogを使用するものをビルド中。
+
+△:JINZO Paint Ver.1.13 ,JINZO Paint 16color Ver.0.09
+Open,Save Asができない。(FileDialog)
+tGetFile.dll対応版が登場!!
+
+△:Super Editor F99 for Windows CE Lite Ver.1.01
+そのままではインストールできないので、手動でインストールします。
+Windows上でsece101.exeを実行中に(インストーラーを終了させると消えてしまうので注意)、explorerでC:\Windows\Temp\SPEDCE\
+spedce.exe.mipsとspedce.dll.mipsを別の場所にコピー。
+それぞれ、spedce.exeとspedce.dllにリネームしてポポペにコピーする。
+開く,保存ができない。(FileDialog)
+拡張子連動させればファイルを開ける。
+画面の下のほうで日本語を入力すると、変換候補のウインドウが見えない。
+動作はすごく軽いです。エディットコントロールを使用していないので64KB以上のファイルも開ける。
+本体RAMのファイルが関連付けでは開けないです。(情報提供:hideyukiさん)
+
+△:mimidi Ver.0.93
+起動するが、ファイルの読み込みができない。(FileDialog)
+DBAppを使って、MimidiFilesというデータベースに手動でMIDIファイルを登録してみると、バッチり動きました!!
+以下のようなファイルを作成して、CE Shellで、
+dbapp -i aaa.txt
+とすると登録できます。
+---aaa.txt ここから
+Database: "mimidifiles" : 0 : 1 : 50002 : 0
+Record :
+Field : 50002 : 0
+Field : 1001F : "\\Multimedia Card\\WORK\\mimidi\\CANYON.MID"
+Field : 2001F : "(CANYON.MID)"
+Field : 3001F : ""
+Field : 40013 : 1DA13
+End
+End Database
+---aaa.txt ここまで
+Ver.0.96からユーザーインターフェースの見直しにより上記の方法を使わなくてもバッチ利動くようになった。
+
+
+△:WavePSGDriver Ver.0.52
+起動するが、ファイルの読み込みができない。(FileDialog)
+音が鳴るかは不明。
+
+△:Oliver's ActionPack Ver.1.5 H/PC Pro用
+とりあえず遊べるが、画面の下がはみ出す。
+
+○:Peter's Gamebox Ver.2.0 H/PC Pro用
+ばっちり遊べる。暇つぶしにおすすめ。
+
+○:Peter's Viewer Ver.2.5 H/PC Pro用
+特に問題なし。(情報提供:岡本さん)
+
+△:NfShot, NfShot2
+MMCに保存ができない。本体RAMは保存可能。
+
+○:Capt XP build 08,  build 07 H/PC Pro用
+特に問題なし。本体サイズが小さいしMMCにも直接保存できるのでおすすめ。
+
+△:Resistance Display Program Build 1
+レイアウトがずれて、１部の部品が隠れてしまう。
+
+×:Utopiasoft Hum MP3 Player Ver.1.62 H/PC Pro用
+起動すると強制終了。
+
+△:Muka Muka Ver.0.08 for Windows CE
+データファイルが開けない。(FileDialog)
+
+△:南京(Nankin) for CE 0.20 (H/PC用)
+とりあえず遊べるが、左右の文字がはみ出す。
+
+△:四川省(Sisensyo) for CE 0.20 (H/PC用)
+とりあえず遊べるが、左右の文字がはみ出す。
+
+△:上海(Shanhai) for CE 0.20 (H/PC用)
+とりあえず遊べるが、左右の文字がはみ出す。
+
+○:PEG for CE Ver.0.10 (CE 2.0 MIPS用)
+ばっちり遊べる!!
+
+△:りすの水晶占い for CE Ver.0.3
+右側がはみ出してしまい、肝心の結果が見えない…
+設定ファイルの読み込み、保存ができない(FileDialog)
+
+△:POCKETだいひんみん Ver.1.01
+下側がはみ出してしまい、肝心の自分のカードが見えない…
+
+△:てんてこ寿司 Ver.1.01
+右側がはみ出してしまい、肝心の部分が見えない…
+
+○:The Pipe for CE Ver.0.20 (H/PC用)
+ばっちり遊べる!!
+
+△:TyperCE/TyperRCE ver 0.99
+左右がはみ出してしまい、肝心の部分が見えない…
+
+△:CedarFTP Version 0.04  Build 25
+GUIのFTPクライアント。ポポペでファイルのUP/DLまで可能に！
+ウインドウのサイズがちょっとはみ出てしまいますが、それほど問題ないです。
+(情報提供:hideyukiさん)
+ポポペ専用版も登場!
+
+○:PunctualCE Ver.0.50
+SNTPサーバを使って、内蔵時計を合わせられます。
+(情報提供:hideyukiさん)
+
+△:GSFinder+TQ Ver. 1.20.3.1
+多機能なファイル管理ツール。すごく快適です。
+(情報提供:hideyukiさん)
+設定ダイアログがはみ出す(H/PC用なので)
+常駐モードにすると強制終了してしまう(Task Tray??)
+
+△→○:nPOP for Windows CE Ver.0.7.6
+とりあえず起動するが終了時に砂時計のまま終了できない(Task Tray??)
+Task Trayを使わない&amp;tGetFile.dllに対応したらOK。
+
+△:perlce (perl for Windows CE)
+とりあえず使える。文字入力時に画面にごみが出る(font??)
+
+○:Stop Watch v1.0
+初期表示位置が右にずれてるけど問題なし。
+ポポペがストップウオッチになります。
+
+△:VNC Viewer Ver.3.3.2beta
+ダイアログのボタンが1部隠れてしまう。
+動作自体は問題なし。
+パソコンとIrDAによるケーブル接続(115.2kbps)だと、実用には程遠い重さでしたが…
+
+○:DECtalk demo Windows 2.0用
+画面がはみ出すが、ばっちり喋る!
+辞書ファイルをルートディレクトリにコピーしないと動かないです。
+Windows 2.11用は動きませんでした。
+
+○:Pocket Tera Term version 0.0
+画面サイズの関係でスクロールバーが出ますが、とりあえず、問題なく使えています
+小さなフォントがあればいいのですが…
+(情報提供:岩間さん)
+
+△:PortForwarder 0.5.11 release October 12, 2000
+タスクトレイがないため、終了処理が正常にできないが、接続／ポートフォワードには問題ないようです（終了時は、ダイアルアップ切断によって強制終了）
+(情報提供:岩間さん)
+
+×:PortForwarder 1.1.1 release February 6, 2001
+設定ファイルが選択できないため、接続できない
+おそらく、tGetFile.dllに対応するか、直接入力ができるようになればＯＫだと思います
+(情報提供:岩間さん)
+<!------------->
+</font></pre>
+<br/><br/><hr/><br/><br/>
+<center>
+<a href="index.html">戻る</a><br/><br/><br/>
+</center>
+</body>
+</html>

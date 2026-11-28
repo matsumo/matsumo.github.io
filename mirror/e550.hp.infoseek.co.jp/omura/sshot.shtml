@@ -1,0 +1,45 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+<head>
+<meta content="text/html; CHARSET=utf-8" http-equiv="Content-Type"/>
+<link href="omura.css" rel="stylesheet" type="text/css"/>
+<title>OMuRA (Old-sc Multi Running Architecture)</title>
+</head>
+<body>
+<h1>ScreenShot</h1>
+<div class="picture">
+<img alt="demo" height="226" src="pic/shot03.png" width="178"/>
+</div>
+<div class="moji">
+付属のDEMOマシンを実行中
+</div>
+<div class="picture">
+<img alt="PC-1360K" height="126" src="pic/1360k.jpg" width="317"/>
+</div>
+<div class="moji">
+PC-1360KでWIDTH,2を実行後、漢字入力モードにしたところ<br/>
+(ただし、今の所漢字の入力はできません)
+</div>
+<div class="picture">
+<img alt="PC-1360K" height="230" src="pic/shot01.jpg" width="377"/>
+</div>
+<div class="moji">
+PC-1360Kで右クリックメニューを表示したところ<br/>
+(空き容量に注目!複数枚のRAM CARD(32KB×2枚)に対応)
+</div>
+<div class="picture">
+<img alt="PC-1450" height="127" src="pic/shot02.jpg" width="317"/>
+</div>
+<div class="moji">
+PC-1450のPROGRAM MODEでプログラムを作成中
+</div>
+<div class="picture">
+<img alt="debugger" height="481" src="pic/shot04.png" width="668"/>
+</div>
+<div class="moji">
+デバッガも内蔵しています<br/>
+(デフォルトでは使用不可になっています)
+</div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<html>
+<head>
+<title>ポポペといっしょ(pBoard対応(シリアルポート化)改造)</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/></head>
+<!--<body bgcolor="#ff4080" text="#ffffff" link="#ffff00" vlink="#00ff00" alink="#0000ff">-->
+--&gt;
+<body alink="#00c0c0" bgcolor="#ffffff" link="#0000ff" text="#000000" vlink="#007f00">
+<center>
+<h2>pBoard対応(シリアルポート化)改造</h2>
+</center>
+<p align="right"><font size="-1">
+最終更新日:2002年3月25日
+</font></p>
+<hr/><br/>
+pBoardを使うには、ぱぷりかさん＆Tedmiyさんがあみ出したシリアルポート化の改造＋αの改造が必要になります。ここでは、そのために必要な改造方法をご紹介しようと思います。<br/>
+<br/>
+シリアルポート化の改造方法に関して、あまり詳しく書かれたページが見当たらなかったので写真や図を多めに使いなるべく具体的に書いてみました。もしわかりにくい所などありましたら私までご連絡ください。<br/>
+ピンアサインなどの技術的な詳細情報に関してはTedmiyさんのページに詳しくかかれていますので、そちらを参照したほうがよいと思います。<br/>
+<br/>
+最後にお約束事項ですが、<font color="#ff0000">皆さんがここに書かれた情報を元に改造に挑戦する場合は、各自の<b>自己責任</b>で行ってください。もしうまくいかずに、ポポペ本体を壊してしまったり、大事なデータが消えてしまったとしても私は一切責任を負いません。また、改造した本体はメーカーの保証がきかなくなります。</font><br/>
+この改造は、かなり細かい作業が必要です。「クロックアップが簡単に出来るよ～」という方でないと難しいかもしれません。<br/>
+<br/>
+(画面イメージのキャプチャーには、uema2さんのCapt XPを使用させていただきました)<br/>
+<br/><br/>
+<br/><br/>
+<hr/>
+<center><h1>では、改造方法です。</h1></center>
+<br/>
+<li><h4>前準備</h4>
+本体の電池を外すと本体RAMの内容が消えてしまいます。<br/>
+まずは、本体RAMの内容をMMCにバックアップしておきましょう。<br/>
+<br/><br/><br/>
+<li><h4>本体の分解</h4>
+まずは、本体を裏返して6本のネジを外します。<br/>
+<a href="pic/serial1.jpg"><img alt="クリックで拡大" height="240" src="pic/serial1s.jpg" width="320"/></a><br/>
+<br/><br/><br/>
+<li><h4>蓋を外す</h4>
+PDCコネクタの蓋とMMCの蓋とバッテリーの蓋を外します。<br/>
+バッテリーとPDCコネクタを外します。<br/>
+<a href="pic/serial2.jpg"><img alt="クリックで拡大" height="240" src="pic/serial2s.jpg" width="320"/></a><br/>
+<br/><br/><br/>
+<li><h4>蓋を外す(2)</h4>
+裏蓋を外します。写真の下のほうからねじるようにすると開けやすいです。<br/>
+(赤外線ポートのカバーとスタイラスを抑えるゴムリングは無くしやすいので気をつけましょう(ピンクの丸))<br/>
+<a href="pic/serial3.jpg"><img alt="クリックで拡大" height="240" src="pic/serial3s.jpg" width="320"/></a><br/>
+<br/><br/><br/>
+<li><h4>基盤を外す</h4>
+3本のネジを外します。(ピンクの丸)<br/>
+コネクタを2つ外します。(ピンクの矢印)<br/>
+目的の場所は基盤の裏側なので基盤をひっくり返します。<br/>
+<a href="pic/serial4.jpg"><img alt="クリックで拡大" height="240" src="pic/serial4s.jpg" width="320"/></a><br/>
+<br/><br/><br/>
+<li><h4>配線を変更</h4>
+改造する個所はピンクの四角で囲んだところです。<br/>
+<a href="pic/serial5.jpg"><img alt="クリックで拡大" height="240" src="pic/serial5s.jpg" width="320"/></a><br/>
+<br/><br/>
+<font size="-1">私の持っているカメラのマクロ機能がしょぼいので、ここからは下手くそな図で我慢してください…<br/>
+(以下の図は上の画像のピンクの四角部分のアップです)</font><br/>
+<br/><br/>
+<li><h4>配線を変更(2)</h4>
+まずはピンクの四角で囲んだ２つのチップ抵抗をいったん外します。<br/>
+(後で再び取り付けるので絶対無くさないように!!)<br/>
+<img height="354" src="pic/serial6.png" width="474"/><br/>
+<br/><br/><br/>
+<li><h4>配線を変更(3)</h4>
+赤い四角で囲んだ部分にセロハンテープなどを貼って基盤から絶縁します。<br/>
+<img height="354" src="pic/serial7.png" width="474"/><br/>
+<br/><br/><br/>
+<li><h4>配線を変更(4)</h4>
+先ほど外したチップ抵抗を再び取り付けます。このときセロハンテープを貼っていない方だけはんだ付けします。<br/>
+<img height="354" src="pic/serial8.png" width="474"/><br/>
+<br/><br/><br/>
+<li><h4>配線を変更(5)</h4>
+チップ抵抗のセロハンテープを貼った方に細い線をはんだ付けしてGNDにはんだ付けします。このときセロハンテープを溶かしてチップ抵抗と基盤がはんだ付けされてしまわないように注意してください。<br/>
+<img height="354" src="pic/serial9.png" width="474"/><br/>
+<br/><br/><br/>
+<li><a name="GPS"><h4>電源の引き出し</h4>
+以上で、シリアルポート化の作業は完了です。<br/>
+あとは、GPSをつなぐ際にはレベル変換回路用に電源が必要なので適当なところから外に引き出しておきます。<br/>
+(GPSをつなぐ予定のない方は不要です)<br/>
++3.3Vが出ているところならどこでもよいのですが、私はPDCコネクタの近くから引き出しました。(写真を参照してください)<br/>
+<a href="pic/serial10.jpg"><img alt="クリックで拡大" height="240" src="pic/serial10s.jpg" width="320"/></a>
+<a href="pic/serial11.jpg"><img alt="クリックで拡大" height="240" src="pic/serial11s.jpg" width="320"/></a><br/>
+<br/><br/><br/>
+<li><h4>PDCコネクタの配線変更</h4>
+pBoardを使用する場合は、さらに本体側のPDCコネクタの配線変更が必要です。<br/>
+写真の右下のコネクタから、紫、橙、茶、黄の4本のコードを外します。コードの先同士が接触しないようにセロハンテープなどで絶縁しておきましょう。<br/>
+GPSを使用したい場合は<a href="#GPS">上記</a>で引き出した電源のコードを茶色のコードにつないでおきます。(携帯側のPDCコネクタの2pinにつながります)<br/>
+<a href="pic/serial12.jpg"><img alt="クリックで拡大" height="240" src="pic/serial12s.jpg" width="320"/></a><br/>
+<br/><br/><br/>
+<li><h4>組み立て＆リストア</h4>
+さて、以上でpBoard接続に必要な改造はすべて終了です。<br/>
+分解したときとは逆の手順で組み立てます。<br/>
+ポポペの本体RAMのデータをMMCからリストアーします。<br/>
+<br/><br/><br/>
+<li><h4>動作確認</h4>
+PDCコネクタを携帯電話に接続します。<br/>
+<a href="archive/GetTelNumber.lzh">GetTelNumber</a>を使用して無事電話番号が取得できれば改造成功です!!!<br/>
+<img alt="こんな感じ" height="240" src="pic/GetTelNumber.png" width="320"/><br/>
+<br/><br/><hr/><br/><br/>
+<center>
+<a href="index.html">戻る</a><br/><br/><br/>
+</center>
+</li></li></li></a></li></li></li></li></li></li></li></li></li></li></li></body>
+</html>

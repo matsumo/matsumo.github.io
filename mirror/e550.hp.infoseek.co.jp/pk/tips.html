@@ -1,0 +1,70 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+<head>
+<meta content="text/html; CHARSET=utf-8" http-equiv="Content-Type"/>
+<title>Pocket Station自作ソフトのページ</title>
+</head>
+<body alink="#FF00FF" bgcolor="#FFFFFF" link="#008040" text="#808080" vlink="#004080">
+<center>
+<b>-Tips-</b>
+<br/>
+<font size="-1">ここには、じっさいに開発してみて気づいた点などを書いていきます<br/>
+(Last Update:Jan.24,2000)
+</font>
+</center>
+<br/><br/><br/><br/>
+<center>
+<table border="1" cellpadding="0" width="400">
+<tr><td align="center"><b>-ソース作成時-</b></td></tr>
+<tr><td align="left"><font size="-1">
+・グローバル変数を定義時に、初期値を設定すると変数がROM上に置かれる(つまり書き換えが不可能になる)。<br/>
+　例)int&amp;nbspa 　　　　　　/* RAM上 */<br/>
+　　&amp;nbspint&amp;nbspa=100;　　　　/* ROM上 */<br/>
+<br/>
+・関数内に大きな配列を作るときは、staticをつけたほうがいい<br/>
+<br/>
+・計算で小数を使おうとすると、コンパイルできない<br/>
+　例)a = b / 2.4;<br/>
+<br/>
+・char型の配列にうまくアクセスできない<br/>
+　回避策として私はいったんlongの変数に入れてから、and 255と8bit左shiftを繰り返して取り出しています<br/>
+　例)char a[4], n;<br/>
+　　 long b;<br/>
+　　 b=(long *)a; 　　　　　　　/* いったん32bit単位で取り出す */<br/>
+　　 n=b&amp;255;　　　　　　　　　/* n=a[0]と同じ */<br/>
+　　 n=(b&gt;&gt;8)&amp;255;　　　　　　/* n=a[1]と同じ */<br/>
+　　 n=(b&gt;&gt;16)&amp;255;　　　　　/* n=a[2]と同じ */<br/>
+　　 n=(b&gt;&gt;24)&amp;255;　　　　　/* n=a[3]と同じ */<br/>
+<br/>
+・//のコメントで全角を使うときは、一番最後の文字の2バイト目が0x5cで終わらないようにする<br/>
+　2バイトコードのことを考慮されていないため、一番最後の文字が'\'であると解釈されて、次の行もコメントとして扱われてしまいます<br/>
+　例)//ソ<br/>
+　　&amp;nbspa=100;<br/>
+　2行目のa=100はコメントとして扱われるのでコンパイルされません<br/>
+<br/>
+</font></td></tr>
+<tr><td align="center"><b>-エミュレータと実機の違い-</b></td></tr>
+<tr><td align="left"><font size="-1">
+・実行速度が100%よりも速い(マシンの性能によって違うかも？)<br/>
+・フラッシュメモリーの領域も書き込みが出来る(RAM状態)<br/>
+・メモリー空間のどこでもアクセスが出来る。実機ではメモリのないとこでは例外が発生する？(固まる)<br/>
+・Timer2が実装されていない。<br/>
+<br/>
+</font></td></tr>
+<tr><td align="center"><b>-その他調べてわかったこと-</b></td></tr>
+<tr><td align="left"><font size="-1">
+・PCMに読ませるデータについて<br/>
+　Windowsの8bitWAVファイルの場合、最低が0、真中が128、最高が255です(つまりunsigned char)<br/>
+　ポケステの場合(10bitのうち上位8bitを使った場合)、最低が-128、真中が0、最高が127です(つまりsigned char)<br/>
+　ということは、最上位bitが符号ビットなので、音量が小でデータをシフトするときは算術シフトしないといけません<br/>
+　初めはWindowsのWAVファイルのデータ部分をそのまま使って、音が悪いなーと思っていたんですがよくよく調べてみたら上記のような違いが有りました<br/>
+<br/>
+</font></td></tr>
+</table>
+<br/><br/><br/><br/>
+</center>
+<center><a href="main.html" target="MAIN">戻る</a></center>
+<br/>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<html>
+<head>
+<title>ポポペといっしょ(ポポペのファームウエア バージョンダウン??)</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/></head>
+<!--<body bgcolor="#ff4080" text="#ffffff" link="#ffff00" vlink="#00ff00" alink="#0000ff">-->
+--&gt;
+<body alink="#00c0c0" bgcolor="#ffffff" link="#0000ff" text="#000000" vlink="#007f00">
+<center>
+<h2>ポポペのファームウエア バージョン<s>アップ</s> <font size="-1">ダウン??</font></h2>
+</center>
+<p align="right"><font size="-1">
+最終更新日:2001年8月27日
+</font></p>
+<hr/><br/>
+私の所有しているポポペもご多分に漏れず32MBのMMCが認識できない、Build 4300でした。そこで、バージョンアップの旅に出しました。保証書を持って行かなかったりしたのでなんだかんだで１ヶ月半くらいかかってしまいました。<br/>
+やっと戻ってきて、早速使ってみると…<br/>
+(画面イメージのキャプチャーには、uema2さんのCapt XPを使用させていただきました)<br/>
+<br/>
+<br/>
+<br/>
+まずは、初期設定時のタッチパネル調整画面の右下を確認すると、3909となっていました。<br/>いやぁ、まさかなぁ…と思いつつ初期設定を済ませて、32MB MMCを挿入。メモリ管理画面でメモリーカードの容量を確認してみると…6MBしか認識してないじゃん…<br/>
+おかしいなぁ、バージョンアップに出したのにバージョンダウンして戻ってきてるぞぉ。<br/>
+バージョンアップ前と後のCVersion.exeの画面キャプチャーは以下のような感じです。<br/>
+(念のために言っておきますが以下の画像は左右逆ではありません、右がバージョンアップ後です)<br/>
+<center>
+<table border="0" cellpadding="2" width="480">
+<tr>
+<td align="center"><font size="-1">-バージョンアップ前-</font></td>
+<td></td>
+<td align="center"><font size="-1">-バージョンアップ後-</font></td>
+</tr>
+<tr>
+<td align="center"><img alt="CVersion.exe(バージョンアップ前)" border="0" height="223" src="pic/sysinfo_before.png" width="207"/></td>
+<td align="center" valign="center">→</td>
+<td align="center"><img alt="CVersion.exe(バージョンアップ後)" border="0" height="224" src="pic/sysinfo_after.png" width="207"/></td>
+</tr>
+</table>
+</center>
+ビルド番号はおろか、CEのバージョンや、ROM IDまで古くなっています…<br/>
+<br/>
+<br/>
+<br/>
+次に、エクスプローラーを立ち上げてみると、バージョンアップ前には無かった[Flash Disk]なるフォルダがあります。<br/>
+初期バージョンのポポペには、本体に2MBのフラッシュメモリーが内蔵されているという話を聞いたことがありますが、どうやら本当だったようです。ところが、このフラッシュメモリーはドライバーで書込み保護をしてるのか書き込みができません…<br/>
+しかも、2MBのはずなのに容量が3.5MBとなっています。圧縮でもされてるのでしょうか??<br/>
+<center>
+<table border="0" cellpadding="2" width="660">
+<tr>
+<td align="center"><font size="-1">-エクスプローラ実行画面-</font></td>
+<td></td>
+<td align="center"><font size="-1">-PC Card Format Tool実行画面-</font></td>
+</tr>
+<tr>
+<td align="center"><img alt="Flash Diskフォルダが…" border="0" height="240" src="pic/flashdisk.png" width="320"/></td>
+<td></td>
+<td align="center" valign="top"><img alt="なぜか3.5MB…" border="0" height="146" src="pic/cardformat.png" width="246"/></td>
+</tr>
+</table>
+</center>
+<br/>
+<br/>
+<br/>
+以上のことから考えられるのは、ポポペのメイン基板(CPUとかメモリがのってるやつ)をバージョンアップに出したときのものより古いやつに取り替えられてしまったみたいです…<br/>
+(今更バージョンの古い基板を新品で用意したとは思えないので、誰かのお下がり??)<br/>
+中身を開けられた気配はあるのです。リセットボタンの押し心地が異常に悪くなってるし、スタイラス収納部分のあたりの立て付けも悪くなってるし。<br/>
+これって、最近バージョンアップに出したポポペは全て意図的にやっているのでしょうかねぇ?? ＞CASIO殿<br/>
+そうだとしたら、嫌がらせとしか思えないですね…<br/>
+<br/><br/>
+これからバージョンアップに出される方は、上記のようなこともあるのでお気をつけください(ってユーザー側で気のつけようが無いですが…)<br/>
+<br/><br/><hr/><br/><br/>
+<center>
+<a href="index.html">戻る</a><br/><br/><br/>
+</center>
+</body>
+</html>

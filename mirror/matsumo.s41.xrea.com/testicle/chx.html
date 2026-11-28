@@ -1,0 +1,225 @@
+<html>
+<head>
+<title>
+自作CEHTTP用拡張ファイル配布
+</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="be500.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<h1>自作CEHTTP用拡張ファイル配布</h1>
+<div class="header">
+まつもが作成したCEHTTP用の拡張ファイルです<br/>
+全てフリーソフトです。気になったものがあったら使ってみてください<br/>
+<br/>
+バイナリはARM,MIPS,SH3,SH4を用意してありますが、動作確認しているのはMIPSのみです。<br/>
+上記以外のバイナリが必要な方はソースから自分でビルドしてください。<br/>
+<br/>
+<div class="warning">※けいこく※<br/>これらの拡張ファイルを使用したことで生じるかもしれない、いかなる損害、不利益等に対しても作者はその責任を負いません。各使用者の責任でご使用ください。以上の点をご理解頂けない方は使用をご遠慮ください</div>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">ダイジェスト認証対応版CEHTTP2</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<!-- <a href="archive/rpng20031108.lzh"> -->バイナリ<!-- </a> -->
+ソース(<a href="archive/cehttp_digest_patch_236.lzh">2.36用</a>,
+<a href="archive/cehttp_digest_patch_235.lzh">2.35用</a>)
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+CEHTTPは基本認証に対応していますが、これはWebブラウザーで入力したパスワードがサーバに対して平文で送られてしまいます。<br/>
+そこで、より安全な認証方式であるダイジェスト認証に対応してみました。<br/>
+ダイジェスト認証では、ユーザ名やパスワード等を元にした nonce というものをサーバに送る事で認証を行います。<br/>
+その暗号化には一方向関数である MD5 を用いるので、仮に nonce を盗み見られたとしても、それを復号化する事は、基本認証と比較すると大変難しいです。<br/>
+ダイジェスト認証に関してはRFC2069に詳しくかかれています<br/>
+<br/>
+ただし、ダイジェスト認証を使うにはWebブラウザ側も対応している必要があります。<br/>
+ところが、比較的新しいブラウザーでないとダイジェスト認証に対応していません。<br/>
+(IE5.0以降, Netscape7.0以降, Opera6.0以降, Mozilla 0.9.7以降, Konqueror 2.2.0以降であればおそらく使えると思います)<br/>
+ブラウザとサーバが対応していれば、インターネットから認証かけたページを見てもパスワード漏れる心配が減ります。(^^)<br/>
+<br/>
+現在このサーバで<a href="/digest/">テスト公開中</a>です。<br/>
+(ID=test, password=pass)
+</td>
+</tr>
+</table>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">deflate.mod</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<a href="archive/deflate20031222.lzh">バイナリ</a>
+<a href="archive/deflate_src20031222.lzh">ソース</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+deflate.modはIETFによって標準化されているContent-Encodingsの規格とzlibを使用して、HTMLなどのファイルを転送する時にサーバ側でgzip圧縮してからブラウザに送信します。<br/>
+ブラウザ側ではこれを解凍して表示します。<br/>
+HTTP 1.1対応のブラウザ(IE5以降、NN6以降、Operaなど)であればクライアント側に一切の追加ソフトウェアは必要ありません。<br/>
+非対応の古いブラウザの場合は圧縮を行わずに送信するので問題なく従来どおりのブラウジングができます）<br/>
+<br/>
+Apacheでいうところの、mod_deflateやmod_gzipのようなものと考えてください。<br/>
+<br/>
+このサイトのように下りに比べて上りの回線が細いADSLで運営している場合には、転送データ量の軽減による高速化が期待できます。<br/>
+<br/>
+現在このサーバで実際に使用中です。<br/>
+今見ているページもブラウザが対応していればgzip圧縮して転送されています。
+</td>
+</tr>
+</table>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">rcounter.chx</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<a href="archive/rcounter20031219.lzh">バイナリ</a>
+<a href="archive/rcounter_src20031219.lzh">ソース</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+GIF画像によるカウンターです。<br/>
+画像の切り替えや複数カウンタの設置が可能です。<br/>
+IPアドレスチェック機能により、ブラウザのリロードなどによる二重カウントを防止し、より正確なカウント数を把握できます。<br/>
+GIF画像連結処理を施していますので、カウンターの画像が1つになります。<br/>
+<br/>
+-出力サンプル-<br/>
+<br/><br/>
+</td>
+</tr>
+</table>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">rpng.chx</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<a href="archive/rpng20031108.lzh">バイナリ</a>
+<a href="archive/rpng_src20031108.lzh">ソース</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+IshiSoft様作成のruiに含まれているrbmp.chxを改造してキャプチャ画像をPNG形式で返すようにしたものです。<br/>
+表示している内容にもよりますがBMP形式に比べてデータ量が1/数～1/数十になります。<br/>
+<div align="center" style="font-size: 12px;">
+例えば以下の画面の場合<br/>BMPだと230400byte<br/>PNGにすると14225byte<br/>です。(約1/16)<br/>
+<img alt="capture例" border="1" height="320" src="images/rpng_sample.png" width="240"/>
+</div>
+PNG変換用にlibpng for WindowsCEとzlib for WindowsCEが必要です。<br/>
+<a href="http://www.tenik.co.jp/~adachi/wince/index_j.html">こちら</a>からダウンロードしてください。<br/>
+ダウンロードするファイルは、<br/>
+<li>lpngce123-bin.zip
+<li>zlibce114-bin.zip
+<br/>の2つです。<br/>
+詳しいインストール方法はアーカイブ内のrpng.txtを参照してください。
+</li></li></td>
+</tr>
+</table>
+<br/><br/>
+-以下、開発中のもの-<br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">cgi.mod</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<!-- <a href="archive/rpng20031108.lzh"> -->バイナリ<!-- </a> -->
+<!-- <a href="archive/rpng_src20031108.lzh"> -->ソース<!-- </a> -->
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+PerlCEを呼び出してPerlで書かれたCGIを実行するMOD拡張です。<br/>
+printでHTMLを出力したり、現在の日時を表示するなどの簡単なCGIの動作には成功していますが、まだまだ不具合が多く実用的なレベルには至っていません。<br/>
+<br/>
+このサーバは容量的にいっぱいなので別マシンでテスト中です。<br/>
+公開できる代物になるかはまだわかりません…<br/>
+</td>
+</tr>
+</table>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">ssi.mod</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<!-- <a href="archive/rpng20031108.lzh"> -->バイナリ<!-- </a> -->
+<!-- <a href="archive/rpng_src20031108.lzh"> -->ソース<!-- </a> -->
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+SSI(Server Side Include)を実現するMOD拡張です。<br/>
+HTML文書中に以下のようなコメントを挿入することにより、サーバー側がコメントの場所に実行コマンドの結果などを置き換えてくれたりする機能です。
+<div>
+&lt;!--#echo var="LAST_MODIFIED"--&gt;
+</div>
+SSI を使用することにより、例えば次のようなことが可能になります。
+<li>すべてのファイルに同じヘッダやフッタを表示することが簡単になる。 
+<li>ファイルの最終更新時刻やサイズを自動的に表示できるようになる。 
+<br/>
+Apacheでいうところの、mod_includeのようなものと考えてください。<br/>
+<!--
+-memo-
+http://www.mysticwall.com/software/wyvern/index.html
+http://tohoho.wakusei.ne.jp/wwwssi.htm
+http://httpd.apache.org/docs-2.0/ja/mod/mod_include.html
+-->
+<br/>
+execが未実装ですが、それ以外はほぼ使えます。(execは標準入出力が使えないから無理かなぁ…)<br/>
+<br/>
+現在このサーバでテスト中です。<a href="ssi/ssi-test.shtml">デモ</a><br/>
+ダウンロードはもうしばらくお待ちください。<br/>
+</li></li></td>
+</tr>
+</table>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">TrevaCam.chx</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<!-- <a href="archive/rpng20031108.lzh"> -->バイナリ<!-- </a> -->
+<!-- <a href="archive/rpng_src20031108.lzh"> -->ソース<!-- </a> -->
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+CEマシンに接続した<a href="http://www.kyocera.co.jp/frame/product/telecom/tsr2/ps_c2/treva_new/treva.htm">Treva</a>をライブカメラにしてしまうchxです<br/>
+<a href="livecam_sample.html">出力サンプル</a><br/>
+<!--
+-memo-
+http://www.paken.org:8080/aaf/treva/
+http://www.geocities.jp/tedmiy/treva.html
+-->
+<br/>
+現在このサーバでテスト中です。<br/>
+公開はもうしばらくお待ちください。<br/>
+</td>
+</tr>
+</table>
+<br/><br/>
+<table border="1" width="100%">
+<tr>
+<td style="color: white; background-color: #4040ff;" width="100%">SSL対応版CEHTTP2</td>
+<td nowrap="" style="background-color: #ffff80; font-size: 12px;">DOWNLOAD:
+<!-- <a href="archive/rpng20031108.lzh"> -->バイナリ<!-- </a> -->
+<!-- <a href="archive/rpng_src20031108.lzh"> -->ソース<!-- </a> -->
+</td>
+</tr>
+<tr>
+<td colspan="2" style="background-color: white;">
+<a href="http://www.openssl.org/">OpenSSL</a>を使ってSSL対応のCEHTTP2をビルドしてみました。<br/>
+暗号化処理でかなり重いかと思いきや結構軽快に動いてます。<br/>
+このライブラリよく出来てますね(マジで)<br/>
+これでインターネットから基本認証かけたページ見てもパスワード漏れる心配が減ります。(^^)<br/>
+<br/>
+現在このサーバで<!-- <a href="https://testicle.ddo.jp/"> --><s>テスト公開中</s><!-- </a> --><font size="-1">(しばらく休止します)</font>です。<br/>
+ダウンロードはもうしばらくお待ちください。<br/>
+</td>
+</tr>
+</table>
+</div>
+<div class="footer">
+<a href="indexm.html">戻る</a>
+</div>
+</body>
+</html>

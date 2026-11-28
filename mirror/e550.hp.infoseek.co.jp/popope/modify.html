@@ -1,0 +1,108 @@
+<html>
+<head>
+<title>ポポペといっしょ(ポポペで動くように変更したソフト)</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/></head>
+<!--<body bgcolor="#ff4080" text="#ffffff" link="#ffff00" vlink="#00ff00" alink="#0000ff">-->
+--&gt;
+<body alink="#00c0c0" bgcolor="#ffffff" link="#0000ff" text="#000000" vlink="#007f00">
+<center>
+<h2>ポポペで動くように変更したソフト</h2>
+</center>
+<p align="right"><font size="-1">
+最終更新日:2002年03月26日
+</font></p>
+<hr/><br/>
+Windows CE用のソフトはかなりの割合でポポペで使用することができますが、残念ながら、そのままの状態ではポポペでは動かなかったり、一部支障があるソフトもあります。
+そこで、これらのソフトを、ソースを変更してコンパイルしなおしたり、exeファイルのリソース変更などを行って動くようにしたもので、作者の方に公開の了解をいただけたものを公開します。<br/>
+変更の際に、元のソフトには無かったバグが入り込んでいる可能性もありますのでご注意ください。<br/>
+ここで公開しているソフトをご利用になる際は、各自の<b>自己責任</b>で行ってください。もしうまくいかずに、オールリセットする羽目になったり、大事なデータが消えてしまったとしても私は一切責任を負いません。<br/>
+(画面イメージのキャプチャーには、uema2さんのCapt XPを使用させていただきました)<br/>
+<br/>
+<br/>
+<br/>
+<a name="Oyajin"></a><b>●Oyajin Apointment for Pocket Post Pet</b><br/>
+Oyajinさんの作られた超～有名なスケジューラーであるOyajin Apointmentをポケットポストペットで動作するように若干の修正を行ったものです。(Oyajin Apointment Ver.0.99fのソースをベースにしています)<br/>
+したがって、ポポペ以外での動作の保証はできません。<br/>
+改変版の公開を快諾してくださったOyajinさん、ありがとうございます。<br/><br/>
+オリジナル版に以下の変更を加えています。<br/>
+・タスクトレーにアイコンを登録削除する部分をコメントアウト<br/>
+・ファイルオープンのコモンダイアログを呼び出す部分を、Tillanosoftさん作成のtGetFile.dllに置き換え<br/>
+・予定入力画面、ダイアログ、メニューのサイズ、部品の配置をポポペ用に最適化<br/>
+・予定入力画面でIMEツールバーを表示するように<br/><br/>
+tGetFile.dllがないと、データファイルの新規作成や読み込みや保存ができないので、<a href="http://tillanosoft.com/">Tillanosoftさんのホームページ</a>からダウンロードしてインストールしてください。<br/>
+<br/>
+<a href="archive/APP099f-p02.lzh">DOWNLOAD</a> Version 0.99f-p02 (2001/06/25)<br/>
+<br/>
+<a href="archive/APP099f-p02src.lzh">ソース</a> Version 0.99f-p02 (2001/06/25)<br/>
+<br/><font size="-1">  -以前のバージョン-</font><br/>
+<a href="archive/APP099f-p01.lzh">DOWNLOAD</a> Version 0.99f-p01 (2001/06/19)<br/>
+<center><font size="-1">-実行画面-</font><br/><img alt="Oyajin(Month)" border="0" height="240" src="pic/Oya_M.png" width="320"/><br/>→<a href="oya_shot.html">もっとスクリーンショットが見たい</a></center>
+<br/>
+<br/>
+<br/>
+<a name="next"></a><b>●Next Train for Windows CE Version 0.80</b><br/>
+現在時刻に最も近い電車の時間を教えてくれる、超～便利なソフト<a href="http://homepage2.nifty.com/NextTrain/">Next Train</a>です。<br/>
+ポポペで動かしてみると、とりあえず動くのですが、320x240dotの画面のリソースが無いため右側がはみ出してしまいます。<br/>
+そこで、exeファイル内のリソースにパッチを当てることで、ポポペの画面サイズに合った画面で使用できます。<br/>
+パッチの公開を快諾してくださったH.TOYOさん、ありがとうございます。<br/>
+<br/>
+<a href="archive/NextTrain080_PPP.lzh">DOWNLOAD</a> 第2版 (2001/06/30)<br/>
+<font size="-1">(オリジナルの実行ファイルに対する差分ファイルですので、<a href="http://homepage2.nifty.com/NextTrain/">こちら</a>からオリジナル版もダウンロードしてください)</font><br/>
+<center>
+<table border="0" cellpadding="2" width="660">
+<tr>
+<td align="center"><font size="-1">-パッチ適用前-</font></td>
+<td></td>
+<td align="center"><font size="-1">-パッチ適用後-</font></td>
+</tr>
+<tr>
+<td align="center"><img alt="NextTrain(パッチ適用前)" border="0" height="240" src="pic/NextTrainO.png" width="320"/></td>
+<td align="center" valign="center">→</td>
+<td align="center"><img alt="NextTrain(パッチ適用後)" border="0" height="240" src="pic/NextTrain.png" width="320"/></td>
+</tr>
+</table>
+</center>
+<br/>
+<br/>
+<br/>
+<a name="nPOP"></a><b>●nPOP for Pocket Post Pet</b><br/>
+nakkaさんの作られたメーラーであるnPOPをポケットポストペットで動作するように若干の修正と機能追加を行ったものです。<br/>
+したがって、ポポペ以外での動作の保証はできません。<br/>
+改変版の公開を快諾してくださったnakkaさん、ありがとうございます。<br/><br/>
+オリジナル版に以下の変更を加えています。<br/>
+・タスクトレーを使わないように<br/>
+・ファイルオープンのダイアログをtGetFile.dllに置き換え<br/>
+・ハードアイコンから起動するポストペットをnPOPで置き換えが可能なように、起動時にコマンドラインオプションを使用可能にした<br/><br/>
+<br/>
+tGetFile.dllがないと、添付ファイルの選択ができないので、<a href="http://tillanosoft.com/">Tillanosoftさんのホームページ</a>からダウンロードしてインストールしてください。<br/><br/>
+<a href="archive/nPOP096p01.lzh">DOWNLOAD</a> Version 0.9.6p01 (2002/02/14)<br/>
+<br/><font size="-1">  -以前のバージョン-</font><br/>
+<a href="archive/nPOP093p01.lzh">DOWNLOAD</a> Version 0.9.3p01 (2001/12/19)<br/>
+<a href="archive/nPOP088p01.lzh">DOWNLOAD</a> Version 0.8.8p01 (2001/11/17)<br/>
+<a href="archive/nPOP085p01.lzh">DOWNLOAD</a> Version 0.8.5p01 (2001/09/27)<br/>
+<a href="archive/nPOP080p01.lzh">DOWNLOAD</a> Version 0.8.0p01 (2001/08/30)<br/>
+<center><font size="-1">-実行画面-</font><br/><img alt="nPOP" border="0" height="240" src="pic/nPOP.png" width="320"/></center>
+<br/>
+<br/>
+<br/>
+<a name="NMEAMonitor"></a><b>●NMEA Monitor for Pocket Post Pet</b><br/>
+Fukuroさんの作られたGPS受信機から送られてくるNMEA0183のデータを受信／表示するためのプログラムであるNMEA Monitor for Windows CE Version 1.01をポケットポストペット用に若干の修正を行ったものです。<br/>
+ポケットポストペットで動かした際にファイルオープンのダイアログが出ないのでtGetFile.dllに対応してファイルオープンのダイアログが出るようにしました。<br/>
+これにより、ログの保存やMap Fan CEへのプラグイン登録が正常に動作するようになります。<br/>
+NMEA Monitorのソースを提供いただき、改変版の公開を快諾してくださったFukuroさん、ありがとうございます。<br/><br/>
+<br/>
+ポポペとGPS受信機をつなぐには<a href="serial.html">ポポペ本体の改造</a>が必要です。<br/>
+tGetFile.dllがないと、ファイルオープンのダイアログが出ないので、<a href="http://tillanosoft.com/">Tillanosoftさんのホームページ</a>からダウンロードしてインストールしてください。<br/><br/>
+<a href="archive/NMEAMon101p01.lzh">DOWNLOAD</a> Version 1.01p01 (2002/03/26)<br/>
+<center><font size="-1">-実行画面-</font><br/><img alt="NMEA Monitor" border="1" height="240" src="pic/NMEAMon.png" width="320"/></center>
+<br/>
+<br/>
+<br/>
+<br/><br/><br/>～公開を検討中のもの (要望が多ければ公開します。ほしい方は電子メール or 掲示板にてご連絡ください)～<br/><br/>
+・今のところ特にありません<br/>
+<br/><br/><hr/><br/><br/>
+<center>
+<a href="index.html">戻る</a><br/><br/><br/>
+</center>
+</body>
+</html>

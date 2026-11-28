@@ -1,0 +1,20 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+<head>
+<meta content="text/html; CHARSET=utf-8" http-equiv="Content-Type"/>
+<link href="omura.css" rel="stylesheet" type="text/css"/>
+<title>OMuRA (Old-sc Multi Running Architecture)</title>
+</head>
+<body>
+<div align="center">
+<font size="2">
+<a href="main.shtml" target="MAIN">Main</a>   
+<a href="OMuRA.shtml" target="MAIN">Introduction</a>   
+<a href="sshot.shtml" target="MAIN">ScreenShot</a>   
+<a href="download.shtml" target="MAIN">Download</a>   
+<s>BBS</s>
+<br/><br/><a href="cfg/index.html" target="MAIN">マシン定義ファイルの書き方(作成中)</a>
+</font></div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<html>
+<head>
+<title>PogoShell勝手に日本語化　インストール方法</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="psj.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<h1>用意するもの</h1>
+<ul>
+<li>PogoShell 1.2h1(PogoShell1.2.h1.zip) <a href="http://sourceforge.net/project/showfiles.php?group_id=58477">ここからダウンロード</a>
+<li>恵梨沙フォント バージョン 1.00(elisa100.lzh) <a href="http://hp.vector.co.jp/authors/VA002310/">ここからダウンロード</a>
+<li>PogoShell 1.2h1勝手に日本語化(PSJ12h1pre3.lzh) <a href="download.html">ここからダウンロード</a>
+</li></li></li></ul>
+<img alt="用意したファイル" height="229" src="img/install1.png" width="383"/><br/>
+<h1>インストール</h1>
+<div>
+PogoShell1.2.h1.zipを解凍します。<br/>
+PSJ12h1pre3.lzhをPogoShell1.2.h1.zipを解凍した所に上書きで解凍します。<br/>
+(メッセージを日本語化したくない場合はtexts,filetypesは上書きしないでください)<br/>
+</div>
+<img alt="アーカイブを解凍" height="229" src="img/install2.png" width="383"/><br/>
+<div>
+elisa100.lzh内のELISA100.FNTをPogoShell1.2.h1\root\.shell\に解凍します<br/>
+</div>
+<img alt="恵梨沙フォントを解凍" height="229" src="img/install3.png" width="383"/><br/>
+<div>
+preview3から全角フォントの形式がFONTX2形式対応になったので、恵梨沙フォント(Original版)をFONTX2形式に変換します。<br/>
+PogoShell1.2.h1\にある_ExecuteMe.batを実行します。
+</div>
+<img alt="FONTX2形式に変換" height="229" src="img/install5.png" width="383"/><br/>
+<img alt="変換中の様子" height="481" src="img/install6.png" width="668"/><br/>
+<div>
+変換が成功すると、PogoShell1.2.h1\root\.shell\にあったELISA100.FNTが無くなり、代わりにELISA100X2.FNTが出来ています。<br/>
+</div>
+<img alt="FONTX2形式に変換された恵梨沙フォント" height="229" src="img/install7.png" width="383"/><br/>
+<div>
+PogoShell1.2.h1\にある_ExecuteMe.bat、_ELISA100_FONTX2_patch.EXEの2つのファイルはもう不要なので削除します。
+</div>
+<img alt="FONTX2形式に変換" height="229" src="img/install8.png" width="383"/><br/>
+<h1>イメージの作成</h1>
+<div>
+ここから先の作業は、日本語化する前のPogoShellと同じです。<br/>
+PogoShell1.2.h1\にあるcreate.batを起動すると、rom.binが作成されます。<br/>
+</div>
+<img alt="ROMイメージの作成" height="291" src="img/install4.png" width="383"/><br/>
+<div>
+あとはフラッシュカートリッジにrom.binを転送してGBAで実行！<br/>
+</div>
+<img alt="起動直後" border="1" height="160" src="img/pogoj.png" width="240"/><br/>
+<h1>現時点でわかっている問題点・制限事項</h1>
+<ul>
+<li><s>TextViewerで表示した全角文字が一部文字化けします</s><br/>
+かなり英語に特化した作りだったのでpreview2からバイナリから除外しました。<br/>
+テキストの閲覧には日本語もばっちりの<a href="http://donki.adam.ne.jp/">SEMI-POGO</a>を使わせていただきましょう!!
+<li>変な日本語訳があるかも(私が適当に訳したので(^^;)
+<li>16dot以上のフォントは右側が欠けます(描画速度向上のためです)
+</li></li></li></ul>
+<ul>
+以下は問題点ではないですが…
+<li>半角カナが表示されないのは、半角フォントを入れ替えれば表示されます<br/>
+→<a href="http://www.angelfire.com/ga3/satou/">佐藤進</a>様が半角カタカナ対応フォントを公開してくださいました。ありがたく使わせていただきましょう。
+</li></ul>
+<img alt="半角フォントを入れ替えた状態" border="1" height="160" src="img/han1.png" width="240"/>
+<img alt="ちなみに、日本語化していないバイナリーでも表示できます" border="1" height="160" src="img/han2.png" width="240"/><br/>
+<a name="fontx2"></a>
+<h1>FONTX2形式フォント対応による表現力の向上</h1>
+<div>
+preview2までは日本語のフォントは恵梨沙フォント(Original版)しか使用出来ませんでした。<br/>
+preview3からはFONTX2形式のフォントに対応したことにより、自分の好きな書体、dot数のフォントを使用できるようになりました。<br/>
+以下に表示例をいくつか置いておきます。
+</div>
+<br/>
+<div class="img">
+半角:<a href="archive/MSUIG12.font">ゴシック体(12dot)</a>、全角:<a href="http://yu_izumi.tripod.co.jp/sinonome/">東雲フォント丸文字(12dot)</a><br/>(テーマはWindows+ベースのオリジナルです)<br/>
+</div>
+<img alt="日本語のファイル名の表示例" border="1" height="160" src="img/fontx2_7.png" width="240"/>
+<img alt="設定画面" border="1" height="160" src="img/fontx2_8.png" width="240"/><br/>
+<div class="img">
+半角:ゴシック体(12dot)、全角:ダサ字(12dot)<br/>(テーマはWindows+ベースのオリジナルです)<br/>
+</div>
+<img alt="日本語のファイル名の表示例" border="1" height="160" src="img/fontx2_9.png" width="240"/>
+<img alt="設定画面" border="1" height="160" src="img/fontx2_a.png" width="240"/><br/>
+<div class="img">
+半角:Tahoma10、全角:<a href="http://www.softclub.co.jp/~zoro/k12x10/">k12x10</a><br/>(ちょっと変わった横12dot×縦10dotのフォント)<br/>
+</div>
+<img alt="日本語のファイル名の表示例" border="1" height="160" src="img/fontx2_b.png" width="240"/>
+<img alt="設定画面" border="1" height="160" src="img/fontx2_c.png" width="240"/><br/>
+<div class="img">
+半角:dungeon9、全角:<a href="http://www.asahi-net.or.jp/~mx5t-syuj/data.htm">ナガ10フォント(10dot)</a><br/>
+</div>
+<img alt="日本語のファイル名の表示例" border="1" height="160" src="img/fontx2_3.png" width="240"/>
+<img alt="設定画面" border="1" height="160" src="img/fontx2_4.png" width="240"/><br/>
+<div class="img">
+半角:Comic Sans(16dot)、全角:<a href="http://hibiya32.hp.infoseek.co.jp/FONTV/">丸ゴシック体『秋葉原16』(16dot)</a><br/>
+スプラッシュ画面を表示すると大きすぎてメモリ破壊が起きてしまうようです。<br/>
+(下の色が変になっているキャプチャ)　12dotフォントまでが限界かも？
+</div>
+<img alt="日本語のファイル名の表示例" border="1" height="160" src="img/fontx2_d.png" width="240"/>
+<img alt="設定画面" border="1" height="160" src="img/fontx2_e.png" width="240"/><br/>
+<img alt="スプラッシュを表示すると…" border="1" height="160" src="img/fontx2_f.png" width="240"/>
+<div>
+※フォントの設定方法<br/>
+.shell/gui.cfgをメモ帳などのテキストエディタで開き以下の2行を追加または修正します。<br/>
+(fontが半角のフォント、kanjiが全角のフォントです。=のあとに設定したいフォントファイル名を書きます)<br/>
+font=.fonts/MSUIG12.font<br/>
+kanji=.fonts/SHRZN12X.fnt<br/>
+<br/><br/>
+※以下独り言…<br/>
+半角と全角のフォントの高さを合わせないと反転表示したときちょっとかっこ悪いです。<br/>
+12dot以上のフォントだと描画速度が結構遅いです。<br/>
+</div>
+<div class="back"><a href="index.html">戻る</a></div>
+</body>
+</html>

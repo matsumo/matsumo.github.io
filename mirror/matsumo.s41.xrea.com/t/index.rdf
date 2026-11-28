@@ -1,0 +1,719 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF 
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns="http://purl.org/rss/1.0/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xml:lang="ja-JP"
+>
+ <channel rdf:about="http://matsumo.s41.xrea.com/t/index.rdf">
+   <title>まつものぺーじ</title>
+   <link>http://matsumo.s41.xrea.com/t/</link>
+   <description>まつものぺーじ</description>
+   <dc:date>2015-01-21T20:08</dc:date>
+   <items>
+     <rdf:Seq>
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c01" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c02" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c03" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c04" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c05" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c06" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c07" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c08" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c09" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c10" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c11" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c12" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c13" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c14" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c15" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c16" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c17" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c18" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c19" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c20" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c21" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c22" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c23" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c24" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c25" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c26" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c27" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c28" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c29" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c30" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c31" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c32" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c33" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c34" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c35" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c36" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c37" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c38" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c39" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c40" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c41" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c42" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c43" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c44" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c45" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c46" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c47" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c48" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c49" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c50" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c51" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c52" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c53" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c54" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c55" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c56" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c57" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c58" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c59" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c60" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c61" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c62" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c63" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c64" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c65" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c66" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c67" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c68" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c69" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c70" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c71" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c72" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c73" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c74" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c75" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c76" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c77" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c78" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c79" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c80" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c81" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c82" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c83" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c84" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c85" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c86" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c87" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c88" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c89" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c90" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c91" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c92" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c93" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c94" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c95" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c96" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c97" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c98" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c99" />
+       <rdf:li rdf:resource="http://matsumo.s41.xrea.com/t/?date=20040223#c100" />
+     </rdf:Seq>
+   </items>
+ </channel>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c01">
+   <title>本日のツッコミ-1 (freeslots)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c01</link>
+   <description>&lt;a href=http://rollyo.com/freeslots&gt;freeslots&lt;/a&gt; [URL=http://rollyo.com/freeslots]free slots[/URL] &lt;a href=http://rollyo...</description>
+   <dc:date>2008-10-17T23:54</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c02">
+   <title>本日のツッコミ-2 (Lovepotion)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c02</link>
+   <description> &lt;a href=&quot;http://www.phentermine-hcl.org/&quot;&gt;phentermine&lt;/a&gt; [url=&quot;http://www.phentermine-hcl.org/&quot;]phentermine[/url] http://..</description>
+   <dc:date>2010-01-26T13:56</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c03">
+   <title>本日のツッコミ-3 (Viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c03</link>
+   <description> Erectile dysfunction, &lt;a href=&quot;http://www.viagraonlineuuk.com/&quot;&gt;viagra online&lt;/a&gt;, 73439, [URL=http://www.viagraonlineuuk...</description>
+   <dc:date>2011-01-27T09:54</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c04">
+   <title>本日のツッコミ-4 (Viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c04</link>
+   <description> Erectile dysfunction, &lt;a href=&quot;http://www.viagraonlinemed.com/&quot;&gt;viagra online&lt;/a&gt;, 230677, [URL=http://www.viagraonlinemed...</description>
+   <dc:date>2011-04-06T11:48</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c05">
+   <title>本日のツッコミ-5 (shozyc)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c05</link>
+   <description>JlzGf6 &lt;a href=&quot;http://crxckxfpeqas.com/&quot;&gt;crxckxfpeqas&lt;/a&gt;, [url=http://znrvuozrfxoc.com/]znrvuozrfxoc[/url], [link=http://..</description>
+   <dc:date>2011-06-12T11:22</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c06">
+   <title>本日のツッコミ-6 (Viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c06</link>
+   <description>, http://www.levitraonlinemeds.com/ Generic levitra online, uffniq, http://www.cialisonlinehq.com/ Buy cialis, oky, http://..</description>
+   <dc:date>2011-06-13T02:33</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c07">
+   <title>本日のツッコミ-7 (Cheap generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c07</link>
+   <description>, http://www.cheapviagrausa.com/ Cheap viagra online, bkionu, http://www.viagragenericfast.com/ Generic viagra, 59683, http://..</description>
+   <dc:date>2011-06-13T04:26</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c08">
+   <title>本日のツッコミ-8 (Buy clomid online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c08</link>
+   <description>, http://www.onlinemedshq.com/buy-clomid-usa.html Clomid success rate, wwxs, http://www.onlinepillshq.com/buy-zithromax-..</description>
+   <dc:date>2011-06-13T12:37</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c09">
+   <title>本日のツッコミ-9 (Generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c09</link>
+   <description>, http://www.discountviagrausa.com/ Viagra sale, xyeevz, http://www.cheapviagraonlineusa.com/ Cheap viagra online, 739, ..</description>
+   <dc:date>2011-06-14T18:10</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c10">
+   <title>本日のツッコミ-10 (Generic viagra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c10</link>
+   <description>, http://www.genericviagraonlineusa.com/ Buy viagra generic, 09439, http://www.onlinepharmacywww.com/ Cheap cialis overnight,..</description>
+   <dc:date>2011-06-16T06:48</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c11">
+   <title>本日のツッコミ-11 (Kamagra oral jelly)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c11</link>
+   <description>, http://levitraonlinehq.com Levitra online, 11564, http://www.cheapviagraonlineus.com/ Cheapest viagra online, =[[, http://..</description>
+   <dc:date>2011-06-17T19:15</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c12">
+   <title>本日のツッコミ-12 (Viagra dose)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c12</link>
+   <description>, http://www.viagraonlinews.com/ Viagra, 8-))), http://www.usaonlineviagra.com/ Viagra online, igxgf, http://www.viagraonlinehq...</description>
+   <dc:date>2011-06-18T10:29</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c13">
+   <title>本日のツッコミ-13 (Diflucan price)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c13</link>
+   <description>, http://www.onlinemedshq.com/buy-clomid-usa.html Buy clomid, 8156, http://www.onlinepillshq.com/buy-zithromax-usa.html ..</description>
+   <dc:date>2011-06-19T06:45</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c14">
+   <title>本日のツッコミ-14 (Nolvadex)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c14</link>
+   <description>, http://www.levitraonlinemeds.com/ Levitra, &gt;:[[[, http://www.onlinepillsws.com/buy-nolvadex-usa.html Nolvadex, 684676,..</description>
+   <dc:date>2011-06-19T16:24</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c15">
+   <title>本日のツッコミ-15 (Levitra prices)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c15</link>
+   <description>, http://www.levitraonlinemeds.com/ Levitra online purchase, :-(((, http://www.cialisonlinehq.com/ Buy cialis, %), http://..</description>
+   <dc:date>2011-06-21T10:57</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c16">
+   <title>本日のツッコミ-16 (Cheap paxil)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c16</link>
+   <description>, http://www.hqmedsusa.com/ Viagra online, %-DDD, http://www.onlinepharmacywd.com/buy-celexa-usa.html Celexa vs lexapro,..</description>
+   <dc:date>2011-06-22T14:48</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c17">
+   <title>本日のツッコミ-17 (Simvastatin)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c17</link>
+   <description>, http://www.discountmedsws.com/buy-voltaren.html Buy voltaren, 0908, http://www.discountmedsws.com/buy-imodium.html Imodium..</description>
+   <dc:date>2011-06-23T00:11</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c18">
+   <title>本日のツッコミ-18 (Instant payday loan)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c18</link>
+   <description>, http://www.greatestdealsws.com/paydayloan.html Payday loans, 1537, http://www.zmedswww.com/comprar-viagra-spain.html Viagra,..</description>
+   <dc:date>2011-06-23T08:18</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c19">
+   <title>本日のツッコミ-19 (Cialis)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c19</link>
+   <description>, http://www.medshq.co.uk/buy-cialis-uk.html Purchase cialis, bhh, http://www.medshq.co.uk/buy-viagra-uk.html Viagra, =OOO,..</description>
+   <dc:date>2011-06-23T09:06</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c20">
+   <title>本日のツッコミ-20 (Faxless payday loans)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c20</link>
+   <description>, http://www.greatestdealsws.com/paydayloan.html Instant payday loan, &gt;:P, http://www.zmedswww.com/comprar-viagra-spain...</description>
+   <dc:date>2011-06-23T14:47</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c21">
+   <title>本日のツッコミ-21 (ekajjogss)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c21</link>
+   <description>ekajjogssvgutzeyzkwa, &lt;a href=&quot;http://cdqdjkuzzkbf.com/&quot;&gt;ibtrjhlxvrxi&lt;/a&gt;, [url=http://cdqdjkuzzkbf.com/]ixdzvkvlaoyp[/url],..</description>
+   <dc:date>2011-06-23T16:59</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c22">
+   <title>本日のツッコミ-22 (Flomax)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c22</link>
+   <description>, http://www.discountmedsws.com/buy-voltaren.html Diclofenac, &gt;:OO, http://www.discountmedsws.com/buy-imodium.html Imodium..</description>
+   <dc:date>2011-06-23T19:40</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c23">
+   <title>本日のツッコミ-23 (Levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c23</link>
+   <description>, http://www.medshq.co.uk/buy-cialis-uk.html Cialis, 122, http://www.medshq.co.uk/buy-viagra-uk.html Buy viagra, 136168,..</description>
+   <dc:date>2011-06-24T17:49</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c24">
+   <title>本日のツッコミ-24 (Viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c24</link>
+   <description>, http://viagraonlinehq.com/ Viagra online, zpfzih, http://www.viagraonlinemed.com/ Generic viagra online, 158, http://www...</description>
+   <dc:date>2011-06-24T19:55</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c25">
+   <title>本日のツッコミ-25 (Viagra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c25</link>
+   <description>, http://www.hqpillsfast.com/buy-cialis-usa.html Cialis price, %-OO, http://www.hqpillsfast.com/buy-viagra-usa.html Viagra..</description>
+   <dc:date>2011-06-26T19:06</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c26">
+   <title>本日のツッコミ-26 (Viagra generic)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c26</link>
+   <description>, http://www.usamedswww.com/buy-viagra-usa.html Buy generic viagra, 089, http://www.genericviagrawww.eu/ Sildenafil, pwmkci,..</description>
+   <dc:date>2011-06-28T08:47</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c27">
+   <title>本日のツッコミ-27 (Levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c27</link>
+   <description>, http://levitraonlinehq.com Levitra, sbk, http://www.cheapviagraonlineus.com/ Cheap viagra, 8-O, http://www.onlinepillws...</description>
+   <dc:date>2011-06-28T13:19</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c28">
+   <title>本日のツッコミ-28 (Azithromycin)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c28</link>
+   <description>, http://azithromycin.securetabshop.com/order-zithromax-online-en.html Zithromax price, 308097, http://www.cheapmedshq.com/..</description>
+   <dc:date>2011-06-28T21:52</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c29">
+   <title>本日のツッコミ-29 (Loperamide)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c29</link>
+   <description>, http://www.discountmedsws.com/buy-voltaren.html Generic voltaren, %-], http://www.discountmedsws.com/buy-imodium.html ..</description>
+   <dc:date>2011-06-29T19:23</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c30">
+   <title>本日のツッコミ-30 (Generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c30</link>
+   <description>, http://www.viagraonlinews.com/ Viagra online, 339273, http://www.usaonlineviagra.com/ Viagra online pharmacy, unru, http://..</description>
+   <dc:date>2011-06-30T06:26</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c31">
+   <title>本日のツッコミ-31 (Generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c31</link>
+   <description>, http://www.discountviagrausa.com/ Cheap viagra, acnvgz, http://www.cheapviagraonlineusa.com/ Viagra, 796, http://www.genericviag..</description>
+   <dc:date>2011-07-01T23:57</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c32">
+   <title>本日のツッコミ-32 (Generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c32</link>
+   <description>, http://www.genericviagraonlinewww.com/ Viagra online without prescription, jdgi, http://www.viagraonlinefast.com/ Viagra..</description>
+   <dc:date>2011-07-05T01:00</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c33">
+   <title>本日のツッコミ-33 (Viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c33</link>
+   <description>, http://www.cheapmedsws.com/ Viagra, 8PP, http://www.zithromaxusazithromycin.com/ Zithromax gonorrhea, veyy, http://www...</description>
+   <dc:date>2011-07-05T20:29</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c34">
+   <title>本日のツッコミ-34 (Generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c34</link>
+   <description>, http://www.cheapviagraonlineuk.com/ Generic viagra, &gt;:-[, http://www.onlinerxweb.com/ Viagra online pharmacy, =]], http://..</description>
+   <dc:date>2011-07-06T03:28</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c35">
+   <title>本日のツッコミ-35 (Cialis online without prescription)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c35</link>
+   <description>, http://www.hqmedsusa.com/ Viagra online, 75036, http://www.genericviagraweb.com/ Viagra, &gt;:-P, http://www.onlinemedicalws...</description>
+   <dc:date>2011-07-06T15:45</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c36">
+   <title>本日のツッコミ-36 (Levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c36</link>
+   <description>, http://www.hqpillsfast.com/buy-cialis-usa.html Cialis, srs, http://www.hqpillsfast.com/buy-viagra-usa.html Viagra price,..</description>
+   <dc:date>2011-07-07T09:53</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c37">
+   <title>本日のツッコミ-37 (Viagra price)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c37</link>
+   <description>, http://www.cheapmedsws.com/ Viagra price, ifgs, http://www.genericviagrawww.eu/ Viagra, 5302, http://www.zithromaxusazithromycin..</description>
+   <dc:date>2011-07-09T02:23</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c38">
+   <title>本日のツッコミ-38 (Generic levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c38</link>
+   <description>, http://www.medshq.co.uk/buy-cialis-uk.html Cialis vs viagra, =PPP, http://www.greatestdealsws.com/paydayloan.html Online..</description>
+   <dc:date>2011-07-09T13:01</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c39">
+   <title>本日のツッコミ-39 (Levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c39</link>
+   <description>, http://levitraonlinehq.com Levitra, 72766, http://www.onlinepillws.com/ Buy viagra without prescription, =-D, http://www...</description>
+   <dc:date>2011-07-12T04:04</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c40">
+   <title>本日のツッコミ-40 (Generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c40</link>
+   <description>, http://www.viagraforsaleusa.com/ Viagra without prescription, %-(((, http://www.viagraonlineie.com/ Viagra sales, :-],..</description>
+   <dc:date>2011-07-13T23:40</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c41">
+   <title>本日のツッコミ-41 (Viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c41</link>
+   <description>, http://www.cheapviagraonlineuk.com/ Cheap viagra, dtbf, http://www.onlinerxweb.com/ Generic viagra online, 4073, http://..</description>
+   <dc:date>2011-07-15T06:54</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c42">
+   <title>本日のツッコミ-42 (Levitra 20mg)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c42</link>
+   <description>, http://www.medshq.co.uk/buy-cialis-uk.html Generic cialis, &gt;:-[[[, http://www.greatestdealsws.com/paydayloan.html Instant..</description>
+   <dc:date>2011-07-15T09:28</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c43">
+   <title>本日のツッコミ-43 (Viagra price)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c43</link>
+   <description>, http://www.viagraforsaleusa.com/ Viagra generic, 431871, http://www.viagraonlineie.com/ Viagra, &gt;:[[, http://www.usamedfast...</description>
+   <dc:date>2011-07-15T23:43</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c44">
+   <title>本日のツッコミ-44 (Buy generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c44</link>
+   <description>, http://www.usamedshq.com/ Viagra, rzfij, http://www.viagraovernighthq.com/ Viagra, 5599, http://www.buyviagraonlinehq...</description>
+   <dc:date>2011-07-16T06:48</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c45">
+   <title>本日のツッコミ-45 (Sumycin)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c45</link>
+   <description>eacyfsnxjldbmlktslsq, &lt;a href=&quot;http://meganlabarbera.com/Elavil.html&quot;&gt;Elavil&lt;/a&gt;, baVUofC, [url=http://meganlabarbera.com/..</description>
+   <dc:date>2011-07-16T12:22</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c46">
+   <title>本日のツッコミ-46 (Cheap cialis)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c46</link>
+   <description>, http://www.hqmedsusa.com/ Order viagra, dxi, http://www.onlinemedicalws.com/ Cheap cialis, =-(((, http://www.genericviagraweb...</description>
+   <dc:date>2011-07-16T15:08</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c47">
+   <title>本日のツッコミ-47 (Viagra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c47</link>
+   <description>, http://viagraonlinehq.com/ Viagra, 3063, http://www.viagraonlinemed.com/ Viagra online, grnx, http://www.onlinemedsweb...</description>
+   <dc:date>2011-07-17T07:41</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c48">
+   <title>本日のツッコミ-48 (Viagra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c48</link>
+   <description>, http://www.viagraonlineww.co.uk/ Online viagra, 88260, http://www.cheapviagrahq.co.uk/ Viagra, xbb, http://www.genericviagrafast..</description>
+   <dc:date>2011-07-17T11:55</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c49">
+   <title>本日のツッコミ-49 (Balkan sobranie cigarettes)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c49</link>
+   <description>ikoxikramzkikegykaoh, &lt;a href=&quot;http://cheapsobraniecigarettes.org/&quot;&gt;Sobranie Cigarettes&lt;/a&gt;, sgTWfDC, [url=http://cheapsobraniecig..</description>
+   <dc:date>2011-07-18T11:22</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c50">
+   <title>本日のツッコミ-50 (Viagra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c50</link>
+   <description>, http://www.viagraonlineau.com/ Viagra, pqaq, http://www.viagraonlineca.com/ Generic viagra online, 674, http://www.viagraonlinew..</description>
+   <dc:date>2011-07-19T00:42</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c51">
+   <title>本日のツッコミ-51 (Avodart truth)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c51</link>
+   <description>jrpmxupvrbdetmxphhxs, &lt;a href=&quot;http://allendaniell.com/Avodart.html&quot;&gt;Avodart&lt;/a&gt;, GxOcxwE, [url=http://allendaniell.com/..</description>
+   <dc:date>2011-07-20T13:11</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c52">
+   <title>本日のツッコミ-52 (Viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c52</link>
+   <description>, http://www.discountviagrausa.com/ Cheap viagra, 733, http://www.genericviagrahq.co.uk/ Viagra generic, txsbi, http://www...</description>
+   <dc:date>2011-07-21T08:46</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c53">
+   <title>本日のツッコミ-53 (Viagra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c53</link>
+   <description>, http://www.genericviagraonlinewww.com/ Generic viagra, 8-], http://www.viagraonlinefast.com/ Generic viagra online, :-..</description>
+   <dc:date>2011-07-21T14:05</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c54">
+   <title>本日のツッコミ-54 (Cheap viagra overnight)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c54</link>
+   <description>, http://www.hqmedsusa.com/ Viagra overnight shipping, :DDD, http://www.onlinemedicalws.com/ Cialis online, 9594, http://..</description>
+   <dc:date>2011-07-22T13:30</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c55">
+   <title>本日のツッコミ-55 (Free Porn)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c55</link>
+   <description>spvezxgmjenxydyuyjld, &lt;a href=&quot;http://baseballminsk.com/&quot;&gt;Free asian porn&lt;/a&gt;, egLJGoI, [url=http://baseballminsk.com/]Free..</description>
+   <dc:date>2011-07-22T14:25</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c56">
+   <title>本日のツッコミ-56 (Discount viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c56</link>
+   <description>, http://www.discountviagrausa.com/ Viagra for sale, zys, http://www.cheapviagraonlineusa.com/ Viagra, 85061, http://www...</description>
+   <dc:date>2011-07-23T12:51</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c57">
+   <title>本日のツッコミ-57 (Viagra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c57</link>
+   <description>, http://viagraonlinehq.com/ Viagra online, foxrf, http://www.viagraonlinemed.com/ Viagra online pharmacy, efyjt, http://..</description>
+   <dc:date>2011-07-23T15:32</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c58">
+   <title>本日のツッコミ-58 (Cialis online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c58</link>
+   <description>, http://www.usapillshq.com/ Viagra for sale, 106431, http://www.leviraonlinefast.com/ Levitra generic, :O, http://www.onlinemedhq..</description>
+   <dc:date>2011-07-25T04:01</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c59">
+   <title>本日のツッコミ-59 (Buy generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c59</link>
+   <description>, http://www.tadalafilonlinehq.com/ Cialis, =-P, http://www.levitraonlinecheap.net/ Buy levitra, %]], http://www.buyviagraww...</description>
+   <dc:date>2011-07-25T07:34</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c60">
+   <title>本日のツッコミ-60 (Buy sildenafil citrate online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c60</link>
+   <description>, http://www.levitraonlinehq.com Levitra online, 3484, http://www.cheapviagraonlineus.com/ Viagra cheap, qkryq, http://www...</description>
+   <dc:date>2011-07-29T21:23</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c61">
+   <title>本日のツッコミ-61 (Generic levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c61</link>
+   <description>, http://www.buyviagraww.com/ Viagra buy, 1610, http://www.levitraonlinecheap.net/ Levitra online pharmacy, swnmg, http://..</description>
+   <dc:date>2011-07-30T09:45</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c62">
+   <title>本日のツッコミ-62 (Cialis)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c62</link>
+   <description>, http://www.cheapviagraonlineusa.com/ Order viagra, 8P, http://www.genericviagraonlineuk.co.uk/ Sildenafil online, &gt;:DD,..</description>
+   <dc:date>2011-08-01T19:31</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c63">
+   <title>本日のツッコミ-63 (Generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c63</link>
+   <description>, http://www.usaonlineviagra.com/ Cheap viagra online, 747, http://www.genericviagrafast.com/ Generic viagra prices, zdas,..</description>
+   <dc:date>2011-08-01T21:31</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c64">
+   <title>本日のツッコミ-64 (Buy viagra online without prescription)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c64</link>
+   <description>, http://www.levitraonlinehq.com Generic levitra online, 27582, http://www.cheapviagraonlineus.com/ Viagra cheap, accs, ..</description>
+   <dc:date>2011-08-02T11:41</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c65">
+   <title>本日のツッコミ-65 (Tadalafil)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c65</link>
+   <description>, http://www.usapillsws.com/ Cheap cialis, rvrn, http://www.genericviagrahhq.com/ Viagra online, wdyqh, http://www.viagraonlineww...</description>
+   <dc:date>2011-08-02T12:33</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c66">
+   <title>本日のツッコミ-66 (Levitra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c66</link>
+   <description>, http://www.usapillshq.com/ Viagra, =-PPP, http://www.onlinepillswww.info/ Viagra, =-(((, http://www.leviraonlinefast.com/..</description>
+   <dc:date>2011-08-02T13:33</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c67">
+   <title>本日のツッコミ-67 (Levitra vs viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c67</link>
+   <description>, http://www.levitraonlinehq.com Generic levitra, ezu, http://www.cheapviagraonlineus.com/ Cheapest viagra online, 6190,..</description>
+   <dc:date>2011-08-02T22:16</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c68">
+   <title>本日のツッコミ-68 (Viagra cheap)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c68</link>
+   <description>, http://www.cheapviagraonlineuk.com/ Viagra cheap, %]]], http://www.orderviagraonlineus.com/ Viagra online, rcgna, http://..</description>
+   <dc:date>2011-08-03T04:00</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c69">
+   <title>本日のツッコミ-69 (Viagra online without prescription)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c69</link>
+   <description>, http://www.viagraonlinehq.com/ Viagra online without prescription, sfwl, http://www.usamedshq.com/ Viagra, 18015, http://..</description>
+   <dc:date>2011-08-04T02:35</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c70">
+   <title>本日のツッコミ-70 (Viagra side effects)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c70</link>
+   <description>, http://www.edtreatmentweb.com/viagra-and-sports/ Generic viagra online, 6998, http://www.edtreatmentwww.com/ Order viagra..</description>
+   <dc:date>2011-08-04T12:48</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c71">
+   <title>本日のツッコミ-71 (Viagra sin receta)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c71</link>
+   <description>, http://www.discountpharmacywww.com/buy-wellbutrin-sr-usa.html Buy wellbutrin, 459282, http://www.usamedsws.com/ Generic..</description>
+   <dc:date>2011-08-04T21:40</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c72">
+   <title>本日のツッコミ-72 (Pharme708)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c72</link>
+   <description> Hello! eefkkdd interesting eefkkdd site! I'm really like it! Very, very eefkkdd good! </description>
+   <dc:date>2011-08-11T10:53</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c73">
+   <title>本日のツッコミ-73 (Viagra Florida)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c73</link>
+   <description>ufbvslrhhaswmdbrcous, &lt;a href=&quot;http://viagraflorida.net/&quot;&gt;Viagra&lt;/a&gt;, TCQPvyS, [url=http://viagraflorida.net/]Cheap generic..</description>
+   <dc:date>2011-08-12T10:08</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c74">
+   <title>本日のツッコミ-74 (Ambien)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c74</link>
+   <description>wizgunbutvnp, &lt;a href=&quot;http://www.cheyennerushing.com/ambien.html&quot;&gt;Ambien&lt;/a&gt;, TkPlFgF, [url=http://www.cheyennerushing...</description>
+   <dc:date>2011-08-22T11:51</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c75">
+   <title>本日のツッコミ-75 (dokcdjgoy)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c75</link>
+   <description>KKgmfL &lt;a href=&quot;http://ifpvkumbgxot.com/&quot;&gt;ifpvkumbgxot&lt;/a&gt;, [url=http://yqgqgqgxkegg.com/]yqgqgqgxkegg[/url], [link=http://..</description>
+   <dc:date>2011-09-23T19:19</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c76">
+   <title>本日のツッコミ-76 (generic cialis)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c76</link>
+   <description>karjtmjwretqgda, http://www.cialisto.com/ generic cialis</description>
+   <dc:date>2011-10-08T17:39</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c77">
+   <title>本日のツッコミ-77 (cheap viagra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c77</link>
+   <description>cxgdbxtbwaekpsl, http://www.cheapviagrapharma.com/ cheap viagra online</description>
+   <dc:date>2011-10-14T06:33</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c78">
+   <title>本日のツッコミ-78 (generic levitra online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c78</link>
+   <description>hephmdyafulakim, http://www.levitracheaprx.com/ generic levitra online</description>
+   <dc:date>2011-10-14T12:19</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c79">
+   <title>本日のツッコミ-79 (sildenafil)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c79</link>
+   <description>klrkjfvrduwxbzq, http://www.cheapviagramedix.com/ sildenafil</description>
+   <dc:date>2011-10-16T17:42</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c80">
+   <title>本日のツッコミ-80 (generic levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c80</link>
+   <description>apftaozbmyezrnz, http://www.genericlevitraprice.com/ generic levitra</description>
+   <dc:date>2011-10-20T18:50</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c81">
+   <title>本日のツッコミ-81 (viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c81</link>
+   <description>csuofmyjwbxbdtx, http://www.cheapviagramen.com/ viagra</description>
+   <dc:date>2011-10-20T19:47</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c82">
+   <title>本日のツッコミ-82 (cheap viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c82</link>
+   <description>tlyhikqlvgdbwke, http://www.cheapviagramedix.com/ cheap viagra</description>
+   <dc:date>2011-10-20T23:59</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c83">
+   <title>本日のツッコミ-83 (propecia
+)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c83</link>
+   <description>ayacnxeoxousdxk, http://www.propeciainfo.com/ propecia</description>
+   <dc:date>2011-10-21T18:04</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c84">
+   <title>本日のツッコミ-84 (cialis no perscription)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c84</link>
+   <description>tctwqyksnxellhc, http://www.cheapcialisprice.com/ cialis no perscription</description>
+   <dc:date>2011-10-21T23:27</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c85">
+   <title>本日のツッコミ-85 (cheap generic viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c85</link>
+   <description>wsgrdiewyjkupzg, http://www.cheapviagradeal.com/ cheap generic viagra</description>
+   <dc:date>2011-10-22T00:20</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c86">
+   <title>本日のツッコミ-86 (sildenafil citrate)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c86</link>
+   <description>xdrxhgofrmotueh, http://www.sendviagra.com/ sildenafil citrate</description>
+   <dc:date>2011-10-22T23:30</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c87">
+   <title>本日のツッコミ-87 (viagra price)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c87</link>
+   <description>xfojmwseudchjmh, http://www.cheapviagraprice.com/ viagra price</description>
+   <dc:date>2011-10-23T22:11</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c88">
+   <title>本日のツッコミ-88 (cheap levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c88</link>
+   <description>qhgfqmvalibnydc, http://www.cheaplevitrarx.com/ cheap levitra</description>
+   <dc:date>2011-10-24T10:34</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c89">
+   <title>本日のツッコミ-89 (cheap kamagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c89</link>
+   <description>ppqwjqldbrbfwtk, http://www.kamagrapillsrx.com/ cheap kamagra</description>
+   <dc:date>2011-10-24T12:17</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c90">
+   <title>本日のツッコミ-90 (buy levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c90</link>
+   <description>rthrglgqvvevekl, http://www.cheaplevitrameds.com/ buy levitra</description>
+   <dc:date>2011-10-25T22:58</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c91">
+   <title>本日のツッコミ-91 (cialis online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c91</link>
+   <description>otxijbnotpcnazb, http://www.cheapcialisdeal.com/ cialis online</description>
+   <dc:date>2011-10-27T17:24</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c92">
+   <title>本日のツッコミ-92 (cialis 10mg)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c92</link>
+   <description>ohexsnoqqrxkvvj, http://www.cheapcialismeds.com/ cialis 10mg</description>
+   <dc:date>2011-10-28T23:05</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c93">
+   <title>本日のツッコミ-93 (cheap viagra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c93</link>
+   <description>iwejomqqaprkvrj, http://www.cheapviagrapharma.com/ cheap viagra</description>
+   <dc:date>2011-11-01T21:11</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c94">
+   <title>本日のツッコミ-94 (canadian pharmacies)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c94</link>
+   <description>kqzygsqdvqedhmi, http://www.familymedpharmacy.com/ canadian pharmacies, http://www.familymedpharmacy.com/kamagra.html buy..</description>
+   <dc:date>2011-11-02T16:07</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c95">
+   <title>本日のツッコミ-95 (cialis canada)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c95</link>
+   <description>dvdmqueaeyjnizn, http://www.cheapcialisprice.com/ cialis canada</description>
+   <dc:date>2011-11-04T03:53</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c96">
+   <title>本日のツッコミ-96 (order cialis)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c96</link>
+   <description>oittmujedviptro, http://www.cialischeaprx.com/ order cialis</description>
+   <dc:date>2011-11-05T21:33</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c97">
+   <title>本日のツッコミ-97 (order levitra)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c97</link>
+   <description>vklbngxydyymutk, http://www.genericlevitraprice.com/ order levitra</description>
+   <dc:date>2011-11-06T02:46</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c98">
+   <title>本日のツッコミ-98 (order cialis online)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c98</link>
+   <description>szglvnsxvauxznf, http://www.cheapcialismeds.com/ order cialis online</description>
+   <dc:date>2011-11-16T09:44</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c99">
+   <title>本日のツッコミ-99 (Diesel)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c99</link>
+   <description>&lt;a href= http://videos-musicales-duranguense-codes.abatollolwtf.in/ &gt;videos musicales duranguense codes&lt;/a&gt; &lt;a href= http://..</description>
+   <dc:date>2011-11-26T10:59</dc:date>
+ </item>
+ <item rdf:about="http://matsumo.s41.xrea.com/t/?date=20040223#c100">
+   <title>本日のツッコミ-100 (Dominic)</title>
+   <link>http://matsumo.s41.xrea.com/t/?date=20040223#c100</link>
+   <description>&lt;a href= http://kinky-twists-styles-gallery.abatollolwtf.in/ &gt;kinky twists styles gallery&lt;/a&gt; &lt;a href= http://denise-austin-..</description>
+   <dc:date>2011-11-26T12:51</dc:date>
+ </item>
+</rdf:RDF>

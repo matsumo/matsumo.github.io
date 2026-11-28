@@ -1,0 +1,166 @@
+<html>
+<head>
+<title>ポポペといっしょ(ポポペを自分色に染める！)</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/></head>
+<!--<body bgcolor="#ff4080" text="#ffffff" link="#ffff00" vlink="#00ff00" alink="#0000ff">-->
+--&gt;
+<body alink="#00c0c0" bgcolor="#ffffff" link="#0000ff" text="#000000" vlink="#007f00">
+<center>
+<h2>ポポペを自分色に染める！</h2>
+</center>
+<p align="right"><font size="-1">
+最終更新日:2001年8月29日
+</font></p>
+<hr/><br/>
+ここでは、ポポペをCE化した後に私が行ったカスタマイズ作業をご紹介しようと思います。<br/>
+皆さんが、ここに書かれた情報を元にチャレンジする場合は、各自の<b>自己責任</b>で行ってください。もしうまくいかずに、オールリセットする羽目になったり、大事なデータが消えてしまったとしても私は一切責任を負いません。<br/>
+(画面イメージのキャプチャーには、<a href="http://www1.mahoroba.ne.jp/~nefa/">Cafe Cappuccinoさん</a>のNfShotとuema2さんのCapt XPを使用させていただきました)<br/>
+<br/>
+<br/>
+まずは、ポポペをCE化します。<a href="http://tillanosoft.com/">Tillanosoftさん</a>の<a href="http://www.geocities.co.jp/SiliconValley-PaloAlto/5006/popope.html">ポケットポストペットで Windows CEのページ</a>が非常に参考になります。<br/>
+<br/>
+<br/>
+<br/>
+<a name="startup"></a><b>●リセット後にSmallMenuが起動するようにする</b><br/>
+リセットするたびにポストペットが起動してしまうのは結構煩わしいので、<a href="http://tillanosoft.com/">Tillanosoftさん</a>作のSmallMenuが起動するようにします。
+<a href="http://www2r.biglobe.ne.jp/~tascal/">TascalSoftさん</a>作のTascalRegeditというソフトを使って以下のレジストリを書き換えます。<br/>
+HKEY_LOCAL_MACHINE\SOFTWARE\CASIO\MCShell\Startup\00\<br/>
+のFileを"(ファイルへのパス)\smenu.exe"に書き換えます。(ファイルへのパスはsmenu.exeがある場所です。例えば\Program Filesなど)<br/>
+ちなみに、Startupの下に01を作るとそれも実行されます。私は、バッテリーメーター(後述)を登録しています。<br/>
+<center><img alt="Start Up" border="0" height="240" src="pic/startup.png" width="320"/></center>
+<br/>
+<br/>
+<br/>
+<a name="ctrl"></a><b>●Ctrlキーを使えるようにする</b><br/>
+ポポペのキーボードにはCtrlキーがありません。<br/>
+そこで、<!--<a href="http://www.kiwi.ne.jp/~snak/">-->Satoshi Nakamuraさん<!--</a>-->作のKeyboard Remapperというソフトを使って、Capsキー（またはタブキー）をCtrlキーに入れ替えます。もちろん、Capsキーが使えなくなりますが、英大文字はShift+英文字キーで入力を代用できますので大した影響はありません。むしろCtrlキーを使えるメリットのほうが非常に大きいです。<br/>
+quack.dllは、MIPSのH/PC (CE 2.0)用(mips/quack.dll)を使用してください。(H/PC Pro(CE 2.11以降)用(mips/ex/quack.dll)は動きません（間違えて組み込むとオールリセットするはめになりますのでご注意!!)）。<br/>
+<center><img alt="Keyboard Remapper" border="0" height="240" src="pic/Quack1.png" width="320"/> <img alt="Keyboard Remapper" border="0" height="240" src="pic/Quack2.png" width="320"/></center>
+<br/>
+<br/>
+<br/>
+<a name="wall"></a><b>●壁紙を変更する</b><br/>
+標準の壁紙?はあまりカッコいいとはいえませんので、自分好みの壁紙に変更します。
+<a href="http://www2r.biglobe.ne.jp/~tascal/">TascalSoftさん</a>作のTascalWPCというソフトが使用可能です。（H/PC版、Ps/PC版ともに使用可能ですが、H/PC版は右側、Ps/PC版は下側のウインドウが表示し切れずにはみ出します）<br/>
+<br/>
+注意点としては<br/>
+・\Multimedia Card\に置いたbitmapファイルは壁紙に指定することができないので、bitmapファイルは本体メモリに置く。<br/>
+・OKボタンを押してもすぐには壁紙が更新されない。一回電源をOFF→ONすると更新されます。<br/>
+<center><img alt="TascalWPC" border="0" height="240" src="pic/TascalWPC.png" width="320"/></center>
+<br/>
+<br/>
+<br/>
+<a name="color"></a><b>●ウインドウの配色を変更する</b><br/>
+標準のウィンドウの配色では、ポポペの本体の色にマッチしないので、自分好みの配色に変更します。<br/>
+<!--<a href="http://www.kt.rim.or.jp/~ym1-cc/">-->MAENO Yasushiさん<!--</a>-->作のMyAppearanceというソフトが使用可能です。<br/>
+ただし、ポポペはcabファイルによるインストールができないので、<a href="archive/MA_inst.lzh">これ</a>を使ってインストールします。詳細は、同梱されているドキュメントを参照してください。
+<br/>
+<center><img alt="Appearance" border="0" height="240" src="pic/Appearance.png" width="320"/> <img alt="Appearance2" border="0" height="240" src="pic/MM.png" width="320"/></center>
+<br/>
+<br/>
+<br/>
+<a name="battm"></a><b>●バッテリーメーターをつける</b><br/>
+ポストペットを起動していた状態では、常にウィンドウの右上にバッテリーメーターがついていましたが、CE化したポポペではタスクバーが無いためバッテリーの残量がわかりません。<br/>
+バッテリーの残量を確認するたびにポストペットを起動するのも面倒ですので、バッテリーメーターのフリーソフトを探してみましたがちょうどよいものが見つかりませんでした。（普通のCEマシンではタスクバーに表示されているので需要が無いのかもしれません）<br/>
+そこで、簡単なバッテリーメーターを自作してみました。<br/>
+battm.exeを起動しておけば、常にバッテリーの残量を確認することができます。(画面の左下のやつがそうです)<br/>
+<a href="download.html#battm">こちら</a>からダウンロードしてください<br/>
+<center><img alt="battm" border="0" height="240" src="pic/battm.png" width="320"/></center>
+<br/>
+<br/>
+<br/>
+<a name="font"></a><b>●フォントを変える</b><br/>
+私は「東雲(しののめ)まるもじフォント」が最近非常にお気に入りで、Palmでも愛用しています。<br/>
+ポポペでも、このフォントが使いたいなーと思って探してみると、<!--<a href="http://ixeris.bios.ics.saitama-u.ac.jp/~koron/software/ABrowser/">-->Muraoka Taroさん<!--</a>-->のところで"BDF東雲 - サイズ限定TTFフォント"と言うのが公開されていました。(Windows 2000でのみ動作確認と書いてありましたが、今のところポポペでも使えています)<br/>
+shinonome-1.0.tar.bz2内の、shino_maru.ttfを\Windows\にコピーして一旦リセットします。後は、フォントを使いたいソフトの設定ダイアログで、"BDF東雲まるもじ"を選択します(フォントサイズは必ず9ptにしないと表示されません)<br/>
+下の、画面イメージは、<a href="http://tillanosoft.com/">Tillanosoftさん</a>作のポケットメモ帳で使用したものです。<br/>
+<center><img alt="東雲フォント" border="0" height="240" src="pic/shino1.png" width="320"/> <img alt="東雲フォント" border="0" height="240" src="pic/shino2.png" width="320"/></center>
+<br/>
+<br/>
+<br/>
+<a name="key"></a><b>●キーリピートの設定を変える</b><br/>
+キーを一定時間押し続けていると、勝手に繰り返し文字が入力されていきます。<br/>
+レジストリの設定を変えることで、キーリピート開始までの時間と、リピートの速さを変更できます。<br/>
+<a href="http://www2r.biglobe.ne.jp/~tascal/">TascalSoftさん</a>作のTascalRegeditというソフトを使って以下のレジストリを書き換えます。<br/><br/>
+HKEY_CURRENT_USER\ControlPanel\Keybd\の<br/>
+InitialDelayがキーリピート開始までの時間(ms??)、デフォルト値は0x000001F4 (500)<br/>
+RepeatRateがリピートの速さ(0～31が有効??)、デフォルト値は0x0000000F (15)<br/>
+リセットすると、変更が有効になるようです。<br/>
+あまり変な値を設定すると、キー入力が困難になるかもしれないのでご注意ください。<br/><br/>
+私のお勧め設定は、<br/>
+InitialDelay=0x0000012C (300)<br/>
+RepeatRate  =0x0000001F (31)<br/>
+です。(マシンがちょっと速くなった気分…あくまで気分です)<br/>
+<br/>
+<br/>
+<br/>
+<a name="settei"></a><b>●設定メニューをカスタマイズして簡易ランチャー化</b><br/>
+設定のハードアイコンを押すと、「設定メニュー」が表示されます。<br/>
+レジストリの設定を変えることで、背景色を変えたり、表示位置やアイコンの変更や、自分の好きなアプリを登録して起動することができます。<br/>
+ここでは、例として背景色の変更と自分の好きなアプリを1つ登録してみます。<br/>
+<a href="http://www2r.biglobe.ne.jp/~tascal/">TascalSoftさん</a>作のTascalRegeditというソフトを使って以下のレジストリを書き換えます。<br/><br/>
+・背景色の変更<br/>
+HKEY_CURRENT_USER\ControlPanel\ControlPanel\の<br/>
+BkColor=0x00RRGGBB　RR,GG,BBはそれぞれ赤、緑、青のレベル(HTMLの色の指定といっしょです)、デフォルト値は0x00b9e2b9 (12182201)<br/>
+<br/>
+・アプリの追加<br/>
+HKEY_CURRENT_USER\ControlPanel\ControlPanel\に新規でTestというキーを作り以下の値を作成します。<br/>
+(0xで始まるものはREG_DWORD、""で囲まれているものはREG_SZ)<br/>
+<table border="1">
+<tr>
+<td>AppName="GSFinder"</td>
+<td>アイコンの下に表示されるアプリ名</td>
+</tr>
+<tr>
+<td>AppPath="\Program Files\GSFinder.exe"</td>
+<td>アプリのパスと名前</td>
+</tr>
+<tr>
+<td>IconPath="\windows\PMemory.bmp"</td>
+<td>アイコンのパスと名前(32x32dot, 16色か256色のBMPファイルが必要)<br/>透過色のパレットの指定方法は不明</td>
+</tr>
+<tr>
+<td>Cmdline=""</td>
+<td>アプリに渡す引数</td>
+</tr>
+<tr>
+<td>Py=0x000000AF</td>
+<td>アイコンの表示開始X座標</td>
+</tr>
+<tr>
+<td>Px=0x00000112</td>
+<td>アイコンの表示開始Y座標</td>
+</tr>
+<tr>
+<td>Cx=0x00000032</td>
+<td>アプリ名を表示する幅</td>
+</tr>
+<tr>
+<td>Cy=0x0000000E</td>
+<td>アプリ名を表示する高さ</td>
+</tr>
+</table>
+<br/>
+上記の変更を行うと以下のような感じになります。もちろんアイコンをタップするとGSFinderは起動します。<br/>
+<center><img alt="設定メニュー変更後" border="0" height="240" src="pic/SetteiMenu.png" width="320"/></center>
+<br/>
+<br/>
+<br/>
+<a name="room"></a><b>●ポストペットの部屋の模様替え</b><br/>
+Windows版のポストペットでは、部屋の模様替えができますが、ポポペではできないように?なってるみたいです。<br/>
+PostPet設定.ppcの中に、部屋のデータファイルの名前が入っているようですが、データが暗号化されているため簡単に書き換えることができません。<br/>
+そこで、デフォルトで表示されている部屋のデータファイルを、自分の用意した部屋のデータファイルで上書きすると模様替えができます。<br/>
+具体的な手順は、<br/>
+　・表示したい部屋のデータファイル(～.pac)を用意します。インターネットでも色々と公開されています。<br/>
+　・用意したファイルを、room_piw.pacにリネームします。<br/>
+　・\Windowsにコピーします。<br/>
+　・ポストペットを起動します。<br/>
+<br/>
+左は\Windows\room_grw.pac、右は<!--<a href="http://www.ne.jp/asahi/go/alaska/souko/npn/9910/dl.html">-->喫茶アラスカさん<!--</a>-->作の江戸長屋です。<br/>
+<center><img alt="\Windows\room_grw.pac" border="0" height="240" src="pic/room_grw.jpg" width="320"/> <img alt="江戸長屋(喫茶アラスカさん作成)" border="0" height="240" src="pic/edonagaya.jpg" width="320"/></center>
+<br/><br/><hr/><br/><br/>
+<center>
+<a href="index.html">戻る</a><br/><br/><br/>
+</center>
+</body>
+</html>

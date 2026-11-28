@@ -1,0 +1,175 @@
+<html>
+<head>
+<title>PC-E500 emulator</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+</head>
+<frameset cols="126,376" rows="*">
+<frame name="menu" noresize="" src="menu.htm"/>
+<frame name="main" src="main.htm"/>
+</frameset>
+<noframes>&amp;amp;amp;lt;!--Begin JavaScript roadmap code.  If editing downloaded HTML source, delete
+ this portion.--&amp;amp;amp;gt;
+
+&amp;amp;amp;lt;script language="JavaScript"&amp;amp;amp;gt;
+&amp;amp;amp;lt;!--
+
+function TripodShowPopup()
+{
+   var bName=navigator.appName;
+   var bVer=parseInt(navigator.appVersion);
+   var now = new Date();
+   var popupURL = "/adm/popup/roadmap.shtml?"+"member_name=matsumo&amp;amp;amp;amp;path=e500j/index.html&amp;amp;amp;amp;client_ip=209.237.238.174&amp;amp;amp;amp;ts=1076151419&amp;amp;amp;amp;ad_type=POPUP&amp;amp;amp;amp;category=net&amp;amp;amp;amp;search_string=pc-e500&amp;amp;amp;amp;id=581f7ca9e20d1a6610134efd6aee611e";
+   var popupName = "TripodPopup";
+
+   if (bName=="Netscape" &amp;amp;amp;amp;&amp;amp;amp;amp; bVer&amp;amp;amp;lt;=3)
+   {
+      var popupWin = window.open("", popupName,'toolbar=0,location=0,directories=0,status=0,menubar=0,scrollbars=0,resizable=0,width=755,height=200,left=200,top=550');
+      popupWin.blur();
+   }
+   else
+   {
+      var popupWin = window.open("", popupName,'toolbar=0,location=0,directories=0,status=0,menubar=0,scrollbars=0,resizable=0,width=745,height=185,left=200,top=500');
+      popupWin.blur();
+   }
+   popupWin.location = popupURL;
+}
+
+TripodShowPopup();
+
+// --&amp;amp;amp;gt;
+&amp;amp;amp;lt;/script&amp;amp;amp;gt;
+
+&amp;amp;amp;lt;script language="JavaScript1.2"&amp;amp;amp;gt;
+&amp;amp;amp;lt;!--
+
+function changeOpenFunction()
+{
+   var original_window_open = window.open;
+   function new_open_function(url, name, features, replace)
+   {
+      if(name != "TripodPopup")
+         return original_window_open(url, name, features, replace);
+   }
+   window.open = new_open_function;
+}
+var bName = navigator.appName;
+
+if(bName != "Netscape")
+   changeOpenFunction();
+
+// --&amp;amp;amp;gt;
+&amp;amp;amp;lt;/script&amp;amp;amp;gt;
+
+&amp;amp;amp;lt;script language="JavaScript"&amp;amp;amp;gt;
+&amp;amp;amp;lt;!--
+window.onload = function () {
+   setKeywordCookie();
+   buildExitHandler();
+}
+
+function setKeywordCookie() {
+    var expdate = new Date ();
+    expdate.setTime (expdate.getTime() + (24 * 60 * 60 * 1000));
+
+    var keyword = 'pc-e500';
+    if( keyword == "(none)") {
+        keyword = '';
+    }
+
+    var reg = new RegExp("http://([\\w\\.\\-]*\\.)?(tripod|angelfire|lycos).com/");
+
+    if ( ! reg.test( document.referrer ) ){
+        SetCookie("Keyword", keyword, '', "/", ".tripod.com");
+    }
+}
+
+function buildExitHandler () {
+    if (document.getElementsByTagName) {
+        var arrAnchor = document.getElementsByTagName('A');
+        for (i=0;i &amp;amp;amp;lt; arrAnchor.length;i++){
+            if (arrAnchor[i].getAttribute) {
+                if ( ! arrAnchor[i].onclick ) {
+                    arrAnchor[i].onclick = function () { exitPage(this); };
+                }
+            }
+        }
+    }
+}
+
+function exitPage(a) {
+    var reg = new RegExp("^http://([\\w\\.\\-]*\\.)?(tripod|angelfire|lycos).com/");
+    if ( reg.test( a.href ) ){
+        return true;
+    }
+
+    var windowLocation = "/bin/exit/exit_page";
+
+    var expdate = new Date ();
+    expdate.setTime (expdate.getTime() + (24 * 60 * 60 * 1000));
+
+    var visited = GetCookie("ExitPage");
+    var keyword = GetCookie("Keyword");
+
+    if ( ! visited  ){
+        w = window.open('', "tr_exit", 'height=700,width=780,scrollbars=yes,resizable=yes' +
+                        'toolbar=no,directories=no,status=no,menubar=no' );
+        w.location = windowLocation + "?q=" + keyword;
+        SetCookie( "ExitPage", "viewed", expdate, "/", ".tripod.com");
+    }
+}
+
+function SetCookie (name,value,expires,path,domain,secure){
+        document.cookie = name + "=" + escape (value) +
+                        ((expires) ? "; expires=" + expires.toGMTString() : "") +
+                        ((path) ? "; path=" + path : "") +
+                        ((domain) ? "; domain=" + domain : "") +
+                        ((secure) ? "; secure" : "");
+}
+
+function getCookieVal (offset){
+        var endstr = document.cookie.indexOf (";", offset);
+        if (endstr == -1)
+                endstr = document.cookie.length;
+        return unescape(document.cookie.substring(offset, endstr));
+  }
+
+function GetCookie (name){
+        var arg = name + "=";
+        var alen = arg.length;
+        var clen = document.cookie.length;
+        if( (document.cookie == null) || (document.cookie.length == null)){
+                return null;
+        }
+        var i = 0;
+        while (i &amp;amp;amp;lt; clen){
+                var j = i + alen;
+                if (document.cookie.substring(i, j) == arg)
+                        return getCookieVal (j);
+                i = document.cookie.indexOf(" ", i) + 1;
+                if (i == 0) break;
+        }
+        return null;
+}
+--&amp;amp;amp;gt;
+&amp;amp;amp;lt;/script&amp;amp;amp;gt;
+&amp;amp;amp;lt;body bgcolor="#FFFFFF"&amp;amp;amp;gt;&amp;amp;amp;lt;script language="JavaScript" src="/adm/embed/common_scripts.js"&amp;amp;amp;gt;&amp;amp;amp;lt;/script&amp;amp;amp;gt;
+&amp;amp;amp;lt;script language="JavaScript"&amp;amp;amp;gt;
+&amp;amp;amp;lt;!--
+  if(!displayTopAd()) document.write("&amp;amp;amp;lt;!" + "--");
+//--&amp;amp;amp;gt;
+&amp;amp;amp;lt;/script&amp;amp;amp;gt;
+
+&amp;amp;amp;lt;div align="center"&amp;amp;amp;gt;
+&amp;amp;amp;lt;A HREF="http://ln.doubleclick.net/jump/bottom.ln/tripod;kw=pc-e500;h=net;sz=728x90;!category=adult;!category=sexualovertones;ord=25669084211135?" target=_top&amp;amp;amp;gt;&amp;amp;amp;lt;IMG WIDTH=728 HEIGHT=90 SRC="http://ln.doubleclick.net/ad/bottom.ln/tripod;kw=pc-e500;h=net;sz=728x90;!category=adult;!category=sexualovertones;ord=25669084211135?"&amp;amp;amp;gt;&amp;amp;amp;lt;/A&amp;amp;amp;gt;
+&amp;amp;amp;lt;br /&amp;amp;amp;gt;
+&amp;amp;amp;lt;/div&amp;amp;amp;gt;
+
+&amp;amp;amp;lt;script language="JavaScript"&amp;amp;amp;gt;
+&amp;amp;amp;lt;!--
+  if(!displayTopAd()) document.write("-" + "-&amp;amp;amp;gt;");
+//--&amp;amp;amp;gt;
+&amp;amp;amp;lt;/script&amp;amp;amp;gt;
+
+
+&amp;amp;amp;lt;/body&amp;amp;amp;gt;</noframes>
+</html>

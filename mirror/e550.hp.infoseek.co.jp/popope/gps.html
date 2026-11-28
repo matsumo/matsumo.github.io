@@ -1,0 +1,72 @@
+<html>
+<head>
+<title>ポポペ + GPSレシーバーでハンディーナビゲーション</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/></head>
+<!--<body bgcolor="#ff4080" text="#ffffff" link="#ffff00" vlink="#00ff00" alink="#0000ff">-->
+--&gt;
+<body alink="#00c0c0" bgcolor="#ffffff" link="#0000ff" text="#000000" vlink="#007f00">
+<center>
+<h2>ポポペ + GPSレシーバーでハンディーナビゲーション</h2>
+</center>
+<p align="right"><font size="-1">
+最終更新日:2002年4月30日
+</font></p>
+<hr/><br/>
+<li><h4>免責</h4>
+はっきり言ってこの改造は、かなり難易度が高いです。<br/>
+皆さんがここに書かれた情報を元に改造に挑戦する場合は、各自の自己責任で行ってください。もしうまくいかずに、ポポペ本体や周辺機器を壊してしまったり、大事なデータが消えてしまったとしても私は一切責任を負いません。また、改造した本体はメーカーの保証がきかなくなります。<br/>
+<br/>
+<br/>
+<br/>
+<li><h4>はじめに</h4>
+ぱぷりかさんとtedmiyがついに、ポポペからシリアル端子を出す方法を見つけてくださいました！(ありがとうございますm(_ _)m)<br/>
+ここでは、tedmiyさんのページの解析結果を元にポポペ←→GPS接続改造を検証してみました。<br/>
+tedmiyさんのページでは、GPS接続用に別のコネクタを増設していますが、私は見た目をなるべくそのままにしたかったので、元々ついているPDCコネクタからシリアルデータを出力させてGPSに接続しました。<br/>
+<br/>
+<br/>
+まず、ポポペ本体をシリアル入出力できるように改造します。シリアルデータはPDCコネクタから出力されます。(PDC出力は使用できなくなります)<br/>
+改造方法の詳細は、<a href="serial.html">こちら</a>を参照してください。<br/>
+<br/>
+<br/>
+次に、GPS(私が所有しているのはeTrex)とポポペ接続用のケーブル＆レベルコンバーターを作成します。<br/>
+<br/>
+<br/>
+<li><h4>用意するもの</h4>
+<center><table border="1">
+<tr><td>番号</td><td align="center">部品</td><td align="center">数量</td></tr>
+<tr><td>U1</td><td>74HC00</td><td align="right">1</td></tr>
+<tr><td>R1</td><td>抵抗(100kΩ)</td><td align="right">1</td></tr>
+<tr><td>R2</td><td>抵抗(3.3kΩ)</td><td align="right">1</td></tr>
+<tr><td>R3</td><td>抵抗(2.2kΩ)</td><td align="right">1</td></tr>
+<tr><td>C1</td><td>コンデンサ(0.1uF)</td><td align="right">1</td></tr>
+<tr><td> </td><td>ePlug <font size="-1">(eTrexじゃない場合は適当に読み替えてください)</font></td><td align="right">1</td></tr>
+<tr><td> </td><td>PDCコネクタ(メス)<font size="-1">←私は携帯の充電器をばらして入手</font></td><td align="right">1</td></tr>
+<tr><td> </td><td>2芯のケーブル</td><td align="right">1～2m</td></tr>
+<tr><td> </td><td>配線材</td><td>少々</td></tr>
+</table></center>
+<br/>
+<br/>
+<br/>
+<li><h4>レベルコンバーターの作成</h4>
+<center><font size="-1">-回路図-</font><br/><img alt="回路図" height="400" src="pic/GPScircuit.png" width="640"/><br/><font size="-1">(レベルコンバータの回路は、半田鍍金さんのホームページに掲載されていたGARMIN to CASIO E-55の回路図を参考にさせていただきました)</font></center>
+<br/>
+<br/>
+<center><font size="-1">-製作例-</font><br/><a href="pic/GPS1.jpg"><img alt="クリックで拡大" height="240" src="pic/GPS1s.jpg" width="320"/></a> <a href="pic/GPS2.jpg"><img alt="クリックで拡大" height="240" src="pic/GPS2s.jpg" width="320"/></a></center>
+<br/>
+<br/>
+<br/>
+<li><h4>いざ接続</h4>
+ナビゲーションソフトは、Mapfan CE 2000を使用しました。地図データはPCであらかじめ切り出しておきます。1つの地図データに縮尺を何段階か持たせることが出来るのが便利です。<br/>
+Mapfan純正のGPSプラグインは、ポポペではうまく動かなかったので、Fukuroさん作成のNMEA Monitor for Windows CEをMapfanのプラグインとして使用しました。<br/>
+ただし、Fukuroさんのところで公開されているNMEA Monitor for Windows CEはポポペで使うとログの保存ができません。そこでポポペ対応版を作成してみました。<br/>
+使いたい方は<a href="modify.html#NMEAMonitor">こちら</a>からダウンロードできます。<br/>
+<center><font size="-1">-接続の様子-</font><br/><a href="pic/GPS3.jpg"><img alt="クリックで拡大" height="240" src="pic/GPS3s.jpg" width="320"/></a></center>
+<br/>
+<center><font size="-1">-実行画面-</font><br/><img alt="TeraTerm CE" border="1" height="240" src="pic/GPS.png" width="320"/> <img alt="NMEA Monitor" border="1" height="240" src="pic/NMEAMon.png" width="320"/><br/>
+<font size="-1">(画面イメージのキャプチャーには、uema2さんのCapt XPを使用させていただきました)</font></center>
+<br/><br/><hr/><br/><br/>
+<center>
+<a href="index.html">戻る</a><br/><br/><br/>
+</center>
+</li></li></li></li></li></body>
+</html>

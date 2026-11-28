@@ -1,0 +1,106 @@
+A:active {
+	color : #00c0c0 ;
+}
+
+A:link {
+	color : #0000ff ;
+}
+
+A:visited {
+	color : #007f00 ;
+}
+
+a:hover {
+	color: #FFFFFF;
+	background-color: #FF0000;
+}
+
+BODY {
+	color : #000000 ;
+	background-color : #c0c0d0 ;
+	margin : 2px ;
+	background-image: url(images/bg.png);
+	background-repeat: repeat;
+	background-attachment: fixed;
+	background-position: left top;
+}
+
+DIV {
+	width : 100% ;
+	padding : 10px ;
+}
+
+P {
+	width : 500px ;
+	margin-left : 50px ;
+}
+
+H1 {
+	padding : 2px ;
+	font-size: medium;
+	border-style : none ;
+	color : #FF0000 ;
+	background-color : #FFc0c0 ;
+}
+
+H2 {
+	font-size: medium;
+	border-style : solid ;
+	color : #FF0000 ;
+}
+
+IMG {
+}
+
+HR {
+	border-style : solid ;
+	color : #ffff80 ;
+}
+
+UL {
+	background-color : #d8d8e8 ;
+}
+
+/* ------------------------------ */
+
+DIV.header {
+	margin-left:5%;
+	margin-right:5%;
+	margin-top:5%;
+	margin-bottom: 32px;
+	background-color : #e0e0f0 ;
+	text-align: center;
+}
+
+DIV.header2 {
+/*	width: 75%;
+	margin: 10%;*/
+	text-align: left;
+}
+
+DIV.footer {
+	text-align: center;
+}
+
+DIV.logo {
+	text-align: center;
+	margin-bottom: 8px;
+}
+
+DIV.warning {
+	text-align: center;
+	border-style: dashed;
+	width: 80%;
+	font-size: 14px;
+	color: red;
+	background-color: yellow;
+}
+
+DIV.bbs {
+	margin-left:5%;
+	margin-right:5%;
+	margin-top:5%;
+	margin-bottom: 32px;
+	background-color : #e0e0f0 ;
+}
+
